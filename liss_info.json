@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-11-29T22:17:56.816644+00:00",
+    "generated_at": "2026-11-29T23:19:19.515916+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-11-30 to 2026-12-07",
@@ -26946,7 +26946,7 @@
       "Period": "P1",
       "ClassCode": "8MATP",
       "TeacherCode": "ZHAO",
-      "RoomCode": "F9"
+      "RoomCode": "LIBRARY_BOOKING"
     },
     {
       "Date": "2026-12-01",
@@ -32065,7 +32065,7 @@
       "Period": "P6",
       "ClassCode": "8MATP",
       "TeacherCode": "ZHAO",
-      "RoomCode": "F9"
+      "RoomCode": "LIBRARY_BOOKING"
     },
     {
       "Date": "2026-12-04",
