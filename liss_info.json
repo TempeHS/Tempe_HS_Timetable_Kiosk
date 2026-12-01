@@ -1,10 +1,10 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-01T04:15:16.295023+00:00",
+    "generated_at": "2026-12-01T20:36:34.148250+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
-    "date_range": "2026-12-01 to 2026-12-08",
+    "date_range": "2026-12-02 to 2026-12-09",
     "days_covered": [
       1,
       2,
@@ -17,7 +17,7 @@
       9,
       10
     ],
-    "total_daily_changes": 1049,
+    "total_daily_changes": 1068,
     "note": "Generated from Sentral API timetable endpoints for LISS integration"
   },
   "timetable_data": [
@@ -25404,1320 +25404,6 @@
   ],
   "daily_changes": [
     {
-      "Date": "2026-12-01",
-      "Type": "Cancellation",
-      "Period": "Lunch",
-      "Year": "11",
-      "Subject": "EMAT"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Cancellation",
-      "Period": "Lunch",
-      "Year": "12"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Cancellation",
-      "Period": "P0",
-      "Year": "11",
-      "Subject": "EMAT"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Cancellation",
-      "Period": "P0",
-      "Year": "12"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P0",
-      "ClassCode": "11ENX1",
-      "TeacherCode": "ROYAL",
-      "RoomCode": "F2"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P0",
-      "ClassCode": "JazzCombo",
-      "TeacherCode": "UNKN",
-      "RoomCode": "C7"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Cancellation",
-      "Period": "P1",
-      "Year": "11",
-      "Subject": "EMAT"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Cancellation",
-      "Period": "P1",
-      "Year": "12"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "11CHEM1",
-      "TeacherCode": "ABRAHAM",
-      "RoomCode": "E1"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "11HFB2",
-      "TeacherCode": "MC HALE",
-      "RoomCode": "D3"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "11HMS1",
-      "TeacherCode": "IBRAHIM",
-      "RoomCode": "A1"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "11LS1",
-      "TeacherCode": "GEORGES",
-      "RoomCode": "D9"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "11PHY2",
-      "TeacherCode": "SMITH",
-      "RoomCode": "D11"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "11PVDI1",
-      "TeacherCode": "BASSETT",
-      "RoomCode": "C9"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "7DT7",
-      "TeacherCode": "TSERPES",
-      "RoomCode": "C3"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "7DT9",
-      "TeacherCode": "LEE",
-      "RoomCode": "C5"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "7ENGB",
-      "TeacherCode": "TAYLOR",
-      "RoomCode": "F5"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "7ENGG",
-      "TeacherCode": "LAANANI",
-      "RoomCode": "F6"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "7MATW",
-      "TeacherCode": "HALL",
-      "RoomCode": "GP"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "7MUS8",
-      "TeacherCode": "TILLETT",
-      "RoomCode": "P5"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "7SCIR",
-      "TeacherCode": "FULTON",
-      "RoomCode": "D12"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "8HISR",
-      "TeacherCode": "HOLLAND",
-      "RoomCode": "D7"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "8MATG",
-      "TeacherCode": "BANSAL",
-      "RoomCode": "P1"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "8MATP",
-      "TeacherCode": "ZHAO",
-      "RoomCode": "F9"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "8MATW",
-      "TeacherCode": "KIM",
-      "RoomCode": "F10"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "8MATY",
-      "TeacherCode": "YE",
-      "RoomCode": "F12"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "8PDHB",
-      "TeacherCode": "HAMILTON",
-      "RoomCode": "COLA_1"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "9ENGB",
-      "TeacherCode": "LYONS",
-      "RoomCode": "F7"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "9ENGG",
-      "TeacherCode": "BYROM",
-      "RoomCode": "TP22"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "9GEOW",
-      "TeacherCode": "SAAY",
-      "RoomCode": "D4"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "9SCIP",
-      "TeacherCode": "CUGALY",
-      "RoomCode": "D10"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "9SCIR",
-      "TeacherCode": "OWEN",
-      "RoomCode": "E2"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P1",
-      "ClassCode": "HUB",
-      "TeacherCode": "ZLOTKOWSKI",
-      "RoomCode": "HUB"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Cancellation",
-      "Period": "P2",
-      "Year": "11",
-      "Subject": "EMAT"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Cancellation",
-      "Period": "P2",
-      "Year": "12"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "11AH1",
-      "TeacherCode": "KIM",
-      "RoomCode": "P2"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "11CAFS1",
-      "TeacherCode": "DOUGLAS",
-      "RoomCode": "A1"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "11CHEM2",
-      "TeacherCode": "OWEN",
-      "RoomCode": "D12"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "11DT1",
-      "TeacherCode": "GREENE",
-      "RoomCode": "C1"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "11ECO2",
-      "TeacherCode": "ALI SHAMIM",
-      "RoomCode": "D7"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "11HMS2",
-      "TeacherCode": "ROBINSON",
-      "RoomCode": "F3"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "11MH1",
-      "TeacherCode": "SAAY",
-      "RoomCode": "D8"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "11VA1",
-      "TeacherCode": "PALMER",
-      "RoomCode": "C9"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "7DRA8",
-      "TeacherCode": "HALL",
-      "RoomCode": "P4"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "7ENGR",
-      "TeacherCode": "BYROM",
-      "RoomCode": "F8"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "7MUS9",
-      "TeacherCode": "O'LOUGHLIN",
-      "RoomCode": "P5"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "7PDHG",
-      "TeacherCode": "MCGUINNESS",
-      "RoomCode": "COLA_1"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "7SCIB",
-      "TeacherCode": "KRITIKOS",
-      "RoomCode": "D10"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "7SCIW",
-      "TeacherCode": "RAY",
-      "RoomCode": "BBLAB"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "7VA7",
-      "TeacherCode": "BASSETT",
-      "RoomCode": "P6"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "8DT7",
-      "TeacherCode": "FORISTAL",
-      "RoomCode": "D3"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "8DT8",
-      "TeacherCode": "LEE",
-      "RoomCode": "C4"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "8ENGW",
-      "TeacherCode": "TAYLOR",
-      "RoomCode": "F5"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "8HISB",
-      "TeacherCode": "CAMBRIDGE",
-      "RoomCode": "P1"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "8SCIG",
-      "TeacherCode": "BATTERS",
-      "RoomCode": "D9"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "8SCIR",
-      "TeacherCode": "HALL",
-      "RoomCode": "E2"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "8VA9",
-      "TeacherCode": "ESPEJEL",
-      "RoomCode": "C8"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "9CHI1",
-      "TeacherCode": "LUO",
-      "RoomCode": "P3"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "9COM2",
-      "TeacherCode": "SIDDIQUA",
-      "RoomCode": "D5"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "9CT1",
-      "TeacherCode": "JONES",
-      "RoomCode": "C10"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "9DAN1",
-      "TeacherCode": "PARAS",
-      "RoomCode": "GP"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "9FT2",
-      "TeacherCode": "MORRIS",
-      "RoomCode": "D2"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "9MU1",
-      "TeacherCode": "TSOUNAKAS",
-      "RoomCode": "D4"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "9PSY2",
-      "TeacherCode": "NEWTON-GRE",
-      "RoomCode": "F2"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "9TT1",
-      "TeacherCode": "BLACK",
-      "RoomCode": "C5"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P2",
-      "ClassCode": "HUB",
-      "TeacherCode": "ZLOTKOWSKI",
-      "RoomCode": "HUB"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Cancellation",
-      "Period": "P3",
-      "Year": "11",
-      "Subject": "EMAT"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Cancellation",
-      "Period": "P3",
-      "Year": "12"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "11BST1",
-      "TeacherCode": "SAAY",
-      "RoomCode": "TP21"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "11ECO1",
-      "TeacherCode": "EAGAN",
-      "RoomCode": "D8"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "11ES1",
-      "TeacherCode": "TSERPES",
-      "RoomCode": "CTC"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "11ITM1",
-      "TeacherCode": "MCGUINNESS",
-      "RoomCode": "C4"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "11LS2",
-      "TeacherCode": "SIDDIQUA",
-      "RoomCode": "D5"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "11MH2",
-      "TeacherCode": "CAMBRIDGE",
-      "RoomCode": "P1"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "11SLR1",
-      "TeacherCode": "HAMILTON",
-      "RoomCode": "COLA_1"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "7DT2",
-      "TeacherCode": "FORISTAL",
-      "RoomCode": "D2"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "7DT3",
-      "TeacherCode": "LEE",
-      "RoomCode": "C3"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "7MATW",
-      "TeacherCode": "HALL",
-      "RoomCode": "E2"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "7MUS1",
-      "TeacherCode": "O'LOUGHLIN",
-      "RoomCode": "P5"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "7PDHP",
-      "TeacherCode": "DOUGLAS",
-      "RoomCode": "F3"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "7SCIG",
-      "TeacherCode": "CUGALY",
-      "RoomCode": "D10"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "7SCIY",
-      "TeacherCode": "RAY",
-      "RoomCode": "D11"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "8DT4",
-      "TeacherCode": "MC HALE",
-      "RoomCode": "C1"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "8DT6",
-      "TeacherCode": "BLACK",
-      "RoomCode": "C10"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "8ENGB",
-      "TeacherCode": "HOLLAND",
-      "RoomCode": "F6"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "8ENGP",
-      "TeacherCode": "WILLIAMS",
-      "RoomCode": "F8"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "8ENGR",
-      "TeacherCode": "LYONS",
-      "RoomCode": "F7"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "8PDHY",
-      "TeacherCode": "NEWTON-GRE",
-      "RoomCode": "F2"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "8VA5",
-      "TeacherCode": "PALMER",
-      "RoomCode": "C8"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "9ENGP",
-      "TeacherCode": "TAYLOR",
-      "RoomCode": "F5"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "9ENGR",
-      "TeacherCode": "ROYAL",
-      "RoomCode": "E1"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "9ENGW",
-      "TeacherCode": "BYROM",
-      "RoomCode": "TP22"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "9GEOB",
-      "TeacherCode": "GEORGES",
-      "RoomCode": "D9"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "9GEOG",
-      "TeacherCode": "ZLOTKOWSKI",
-      "RoomCode": "P2"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P3",
-      "ClassCode": "HUB",
-      "TeacherCode": "STOJA-AYHA",
-      "RoomCode": "HUB"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Cancellation",
-      "Period": "P4",
-      "Year": "11",
-      "Subject": "EMAT"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Cancellation",
-      "Period": "P4",
-      "Year": "12"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "11ENXX1",
-      "TeacherCode": "WILLIAMS",
-      "RoomCode": "F5"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "11ISC1",
-      "TeacherCode": "SAAY",
-      "RoomCode": "E2"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "11MAX1",
-      "TeacherCode": "PALEOLOGOS",
-      "RoomCode": "F9"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "7&8_Basketball_Girls1",
-      "TeacherCode": "ROBINSON",
-      "RoomCode": "A1"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "7&8_Canoeing1",
-      "TeacherCode": "LEE",
-      "RoomCode": "CTC"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "7&8_Cricket_Boys1",
-      "TeacherCode": "TSOUNAKAS",
-      "RoomCode": "D11"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "7&8_House_Sport1",
-      "TeacherCode": "MCGUINNESS",
-      "RoomCode": "C3"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "7&8_House_Sport2",
-      "TeacherCode": "CUGALY",
-      "RoomCode": "E1"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "7&8_House_Sport3",
-      "TeacherCode": "BANSAL",
-      "RoomCode": "C1"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "7&8_House_Sport4",
-      "TeacherCode": "HALL",
-      "RoomCode": "P4"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "7&8_Oztag_Boys1",
-      "TeacherCode": "DOUGLAS",
-      "RoomCode": "F2"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "7&8_Oztag_Boys2",
-      "TeacherCode": "GOUZOULIS",
-      "RoomCode": "F10"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "7&8_Oztag_Girls1",
-      "TeacherCode": "ESPEJEL",
-      "RoomCode": "P3"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "7&8_RockClimbing1",
-      "TeacherCode": "LUO",
-      "RoomCode": "D9"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "7&8_RockClimbing2",
-      "TeacherCode": "DJAVADKHAN",
-      "RoomCode": "D7"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "7&8_RockClimbing3",
-      "TeacherCode": "STOJA-AYHA",
-      "RoomCode": "D8"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "7&8_Tennis1",
-      "TeacherCode": "ZHAO",
-      "RoomCode": "P5"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "7&8_Volleyball_Boys1",
-      "TeacherCode": "IBRAHIM",
-      "RoomCode": "F6"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "9&10_Basketball_Recreation1",
-      "TeacherCode": "MORRIS",
-      "RoomCode": "BBLAB"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "9&10_Basketball_Recreation2",
-      "TeacherCode": "O'LOUGHLIN",
-      "RoomCode": "D5"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "9&10_Gym&Weights1",
-      "TeacherCode": "BATTERS",
-      "RoomCode": "GP"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "9&10_Iceskating1",
-      "TeacherCode": "PALMER",
-      "RoomCode": "C8"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "9&10_Pickleball1",
-      "TeacherCode": "KIM",
-      "RoomCode": "TP22"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "9&10_TableTennis1",
-      "TeacherCode": "BASSETT",
-      "RoomCode": "C9"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "9&10_Touch_Football_Girls1",
-      "TeacherCode": "NEWTON-GRE",
-      "RoomCode": "F3"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "9&10_Walking1",
-      "TeacherCode": "SELLIS",
-      "RoomCode": "F11"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "9&10_Walking2",
-      "TeacherCode": "CAMBRIDGE",
-      "RoomCode": "P2"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "9&10_Walking3",
-      "TeacherCode": "KRITIKOS",
-      "RoomCode": "P1"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "9&10_Walking5",
-      "TeacherCode": "MEMIS",
-      "RoomCode": "D4"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "HUB",
-      "TeacherCode": "ZLOTKOWSKI",
-      "RoomCode": "HUB"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P4",
-      "ClassCode": "SportDetention",
-      "TeacherCode": "TSERPES",
-      "RoomCode": "E3"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Cancellation",
-      "Period": "P5",
-      "Year": "11",
-      "Subject": "EMAT"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Cancellation",
-      "Period": "P5",
-      "Year": "12"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "11ENXX1",
-      "TeacherCode": "WILLIAMS",
-      "RoomCode": "F5"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "11ISC1",
-      "TeacherCode": "SAAY",
-      "RoomCode": "E2"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "11MAX1",
-      "TeacherCode": "PALEOLOGOS",
-      "RoomCode": "F9"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "7&8_Basketball_Girls1",
-      "TeacherCode": "ROBINSON",
-      "RoomCode": "A1"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "7&8_Canoeing1",
-      "TeacherCode": "LEE",
-      "RoomCode": "CTC"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "7&8_Cricket_Boys1",
-      "TeacherCode": "TSOUNAKAS",
-      "RoomCode": "D11"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "7&8_House_Sport1",
-      "TeacherCode": "MCGUINNESS",
-      "RoomCode": "C3"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "7&8_House_Sport2",
-      "TeacherCode": "CUGALY",
-      "RoomCode": "E1"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "7&8_House_Sport3",
-      "TeacherCode": "BANSAL",
-      "RoomCode": "C1"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "7&8_House_Sport4",
-      "TeacherCode": "HALL",
-      "RoomCode": "P4"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "7&8_Oztag_Boys1",
-      "TeacherCode": "DOUGLAS",
-      "RoomCode": "F2"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "7&8_Oztag_Boys2",
-      "TeacherCode": "GOUZOULIS",
-      "RoomCode": "F10"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "7&8_Oztag_Girls1",
-      "TeacherCode": "ESPEJEL",
-      "RoomCode": "P3"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "7&8_RockClimbing1",
-      "TeacherCode": "LUO",
-      "RoomCode": "D9"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "7&8_RockClimbing2",
-      "TeacherCode": "DJAVADKHAN",
-      "RoomCode": "D7"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "7&8_RockClimbing3",
-      "TeacherCode": "STOJA-AYHA",
-      "RoomCode": "D8"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "7&8_Tennis1",
-      "TeacherCode": "ZHAO",
-      "RoomCode": "P5"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "7&8_Volleyball_Boys1",
-      "TeacherCode": "IBRAHIM",
-      "RoomCode": "F6"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "9&10_Basketball_Recreation1",
-      "TeacherCode": "MORRIS",
-      "RoomCode": "BBLAB"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "9&10_Basketball_Recreation2",
-      "TeacherCode": "O'LOUGHLIN",
-      "RoomCode": "D5"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "9&10_Gym&Weights1",
-      "TeacherCode": "BATTERS",
-      "RoomCode": "GP"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "9&10_Iceskating1",
-      "TeacherCode": "PALMER",
-      "RoomCode": "C8"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "9&10_Pickleball1",
-      "TeacherCode": "KIM",
-      "RoomCode": "TP22"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "9&10_TableTennis1",
-      "TeacherCode": "BASSETT",
-      "RoomCode": "C9"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "9&10_Touch_Football_Girls1",
-      "TeacherCode": "NEWTON-GRE",
-      "RoomCode": "F3"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "9&10_Walking1",
-      "TeacherCode": "SELLIS",
-      "RoomCode": "F11"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "9&10_Walking2",
-      "TeacherCode": "CAMBRIDGE",
-      "RoomCode": "P2"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "9&10_Walking3",
-      "TeacherCode": "KRITIKOS",
-      "RoomCode": "P1"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "9&10_Walking5",
-      "TeacherCode": "MEMIS",
-      "RoomCode": "D4"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "HUB",
-      "TeacherCode": "ZLOTKOWSKI",
-      "RoomCode": "HUB"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P5",
-      "ClassCode": "SportDetention",
-      "TeacherCode": "TSERPES",
-      "RoomCode": "E3"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Cancellation",
-      "Period": "P6",
-      "Year": "11",
-      "Subject": "EMAT"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Cancellation",
-      "Period": "P6",
-      "Year": "12"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Class",
-      "Period": "P6",
-      "ClassCode": "HW",
-      "TeacherCode": "ZLOTKOWSKI",
-      "RoomCode": "D10"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Cancellation",
-      "Period": "P7",
-      "Year": "11",
-      "Subject": "EMAT"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Cancellation",
-      "Period": "P7",
-      "Year": "12"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Cancellation",
-      "Period": "Recess",
-      "Year": "11",
-      "Subject": "EMAT"
-    },
-    {
-      "Date": "2026-12-01",
-      "Type": "Cancellation",
-      "Period": "Recess",
-      "Year": "12"
-    },
-    {
       "Date": "2026-12-02",
       "Type": "Cancellation",
       "Period": "Lunch",
@@ -26777,7 +25463,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "11BIO1",
-      "TeacherCode": "TSOUNAKAS",
+      "TeacherCode": "O'LOUGHLIN",
       "RoomCode": "D12"
     },
     {
@@ -26801,7 +25487,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "11MAS3",
-      "TeacherCode": "YE",
+      "TeacherCode": "LIU",
       "RoomCode": "F11"
     },
     {
@@ -26953,7 +25639,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "9GEOW",
-      "TeacherCode": "KAPPAS",
+      "TeacherCode": "TSOUNAKAS",
       "RoomCode": "F3"
     },
     {
@@ -27102,7 +25788,7 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "7SCIB",
-      "TeacherCode": "TSOUNAKAS",
+      "TeacherCode": "BARZOVSKI",
       "RoomCode": "D12"
     },
     {
@@ -27174,7 +25860,7 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "9GEOR",
-      "TeacherCode": "KAPPAS",
+      "TeacherCode": "TSOUNAKAS",
       "RoomCode": "F3"
     },
     {
@@ -27323,7 +26009,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "7MATR",
-      "TeacherCode": "ZHAO",
+      "TeacherCode": "O'LOUGHLIN",
       "RoomCode": "F11"
     },
     {
@@ -27395,7 +26081,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "9MAT1",
-      "TeacherCode": "YE",
+      "TeacherCode": "OWEN",
       "RoomCode": "GP"
     },
     {
@@ -27608,7 +26294,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "8MATP",
-      "TeacherCode": "ZHAO",
+      "TeacherCode": "ALI SHAMIM",
       "RoomCode": "F11"
     },
     {
@@ -27624,7 +26310,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "8MATY",
-      "TeacherCode": "YE",
+      "TeacherCode": "GOUDIS",
       "RoomCode": "F9"
     },
     {
@@ -27648,7 +26334,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "9PDHB",
-      "TeacherCode": "ROBINSON",
+      "TeacherCode": "JONES",
       "RoomCode": "GYM_2"
     },
     {
@@ -27656,7 +26342,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "9PDHP",
-      "TeacherCode": "IBRAHIM",
+      "TeacherCode": "GREENE",
       "RoomCode": "F3"
     },
     {
@@ -27725,7 +26411,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "11HMS1",
-      "TeacherCode": "IBRAHIM",
+      "TeacherCode": "SIDDIQUA",
       "RoomCode": "A1"
     },
     {
@@ -27853,7 +26539,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "8MATY",
-      "TeacherCode": "YE",
+      "TeacherCode": "GREENE",
       "RoomCode": "F12"
     },
     {
@@ -28034,7 +26720,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "7PDHY",
-      "TeacherCode": "IBRAHIM",
+      "TeacherCode": "GEORGES",
       "RoomCode": "GYM_1"
     },
     {
@@ -28074,7 +26760,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "8SCIP",
-      "TeacherCode": "CUGALY",
+      "TeacherCode": "MOREIRA",
       "RoomCode": "D11"
     },
     {
@@ -29757,7 +28443,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "11VA1",
-      "TeacherCode": "PALMER",
+      "TeacherCode": "UNKN",
       "RoomCode": "C9"
     },
     {
@@ -30404,7 +29090,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "9PDHW",
-      "TeacherCode": "BOLTON",
+      "TeacherCode": "UNKN",
       "RoomCode": "COLA_1"
     },
     {
@@ -30537,7 +29223,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "8PDHB",
-      "TeacherCode": "MORRIS",
+      "TeacherCode": "UNKN",
       "RoomCode": "COLA_1"
     },
     {
@@ -30718,7 +29404,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "8PDHW",
-      "TeacherCode": "BOLTON",
+      "TeacherCode": "UNKN",
       "RoomCode": "COLA_1"
     },
     {
@@ -33611,6 +32297,1472 @@
     },
     {
       "Date": "2026-12-08",
+      "Type": "Cancellation",
+      "Period": "Recess",
+      "Year": "12"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Cancellation",
+      "Period": "Lunch",
+      "Year": "11",
+      "Subject": "EMAT"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Cancellation",
+      "Period": "Lunch",
+      "Year": "12"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Cancellation",
+      "Period": "P0",
+      "Year": "11",
+      "Subject": "EMAT"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Cancellation",
+      "Period": "P0",
+      "Year": "12"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P0",
+      "ClassCode": "11ISC1",
+      "TeacherCode": "BOURKE",
+      "RoomCode": "E2"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P0",
+      "ClassCode": "11MAXX1",
+      "TeacherCode": "PALEOLOGOS",
+      "RoomCode": "F9"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P0",
+      "ClassCode": "Choir",
+      "TeacherCode": "TILLETT",
+      "RoomCode": "C6"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Cancellation",
+      "Period": "P1",
+      "Year": "11",
+      "Subject": "EMAT"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Cancellation",
+      "Period": "P1",
+      "Year": "12"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "11BIO2",
+      "TeacherCode": "OWEN",
+      "RoomCode": "D10"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "11BST3",
+      "TeacherCode": "GOUDIS",
+      "RoomCode": "D4"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "11ENT1",
+      "TeacherCode": "TILLETT",
+      "RoomCode": "C7"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "11MAS1",
+      "TeacherCode": "SELLIS",
+      "RoomCode": "D8"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "11MAS2",
+      "TeacherCode": "BANSAL",
+      "RoomCode": "D5"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "11MAT1",
+      "TeacherCode": "LIU",
+      "RoomCode": "F10"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "11MAT2",
+      "TeacherCode": "KIM",
+      "RoomCode": "F11"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "11MATX1",
+      "TeacherCode": "PALEOLOGOS",
+      "RoomCode": "F9"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "7DT3",
+      "TeacherCode": "TSERPES",
+      "RoomCode": "C3"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "7DT8",
+      "TeacherCode": "GREENE",
+      "RoomCode": "CTC"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "7DT9",
+      "TeacherCode": "LEE",
+      "RoomCode": "C5"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "7MATG",
+      "TeacherCode": "HALL",
+      "RoomCode": "LIB_CLASS"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "7MUS1",
+      "TeacherCode": "O'LOUGHLIN",
+      "RoomCode": "C6"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "7MUS2",
+      "TeacherCode": "BOMBARDIER",
+      "RoomCode": "P5"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "7MUS7",
+      "TeacherCode": "BYRNES",
+      "RoomCode": "P4"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "7PDHW",
+      "TeacherCode": "MOREIRA",
+      "RoomCode": "F2"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "8DT4",
+      "TeacherCode": "MC HALE",
+      "RoomCode": "C1"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "8DT7",
+      "TeacherCode": "FULTON",
+      "RoomCode": "D2"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "8DT9",
+      "TeacherCode": "BLACK",
+      "RoomCode": "C4"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "8PDHB",
+      "TeacherCode": "HAMILTON",
+      "RoomCode": "COLA_1"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "8PDHR",
+      "TeacherCode": "ROBINSON",
+      "RoomCode": "F3"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "8VA5",
+      "TeacherCode": "PALMER",
+      "RoomCode": "C8"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "8VA6",
+      "TeacherCode": "CUGALY",
+      "RoomCode": "C9"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "8VA8",
+      "TeacherCode": "BASSETT",
+      "RoomCode": "P6"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "9GEOB",
+      "TeacherCode": "GEORGES",
+      "RoomCode": "D9"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "9GEOG",
+      "TeacherCode": "MEMIS",
+      "RoomCode": "P1"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "9GEOR",
+      "TeacherCode": "TSOUNAKAS",
+      "RoomCode": "P2"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "9GEOY",
+      "TeacherCode": "LUO",
+      "RoomCode": "P3"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "9SCIP",
+      "TeacherCode": "RAY",
+      "RoomCode": "D12"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "9SCIW",
+      "TeacherCode": "SMITH",
+      "RoomCode": "D11"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P1",
+      "ClassCode": "HUB",
+      "TeacherCode": "VITANOV",
+      "RoomCode": "HUB"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Cancellation",
+      "Period": "P2",
+      "Year": "11",
+      "Subject": "EMAT"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Cancellation",
+      "Period": "P2",
+      "Year": "12"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "11ASSE1",
+      "TeacherCode": "LUO",
+      "RoomCode": "F6"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "11ASSE2",
+      "TeacherCode": "CUGALY",
+      "RoomCode": "F2"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "11ASSE3",
+      "TeacherCode": "PALEOLOGOS",
+      "RoomCode": "F9"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "11ASSE4",
+      "TeacherCode": "ALI SHAMIM",
+      "RoomCode": "F11"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "11ASSE5",
+      "TeacherCode": "BARZOVSKI",
+      "RoomCode": "F12"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "11ASSE6",
+      "TeacherCode": "ZHAO",
+      "RoomCode": "F10"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "11ASSEENT",
+      "TeacherCode": "TILLETT",
+      "RoomCode": "COLA_1"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "7GRIT1",
+      "TeacherCode": "OWEN",
+      "RoomCode": "D10"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "7GRIT2",
+      "TeacherCode": "WHITE",
+      "RoomCode": "D11"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "7GRIT3",
+      "TeacherCode": "RAY",
+      "RoomCode": "D12"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "7GRIT4",
+      "TeacherCode": "MOREIRA",
+      "RoomCode": "D7"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "7GRIT5",
+      "TeacherCode": "BASSETT",
+      "RoomCode": "D8"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "7GRIT6",
+      "TeacherCode": "ROBINSON",
+      "RoomCode": "D9"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "8ASSEB",
+      "TeacherCode": "YIN",
+      "RoomCode": "E2"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "8ASSEG",
+      "TeacherCode": "JACKSON",
+      "RoomCode": "GP"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "8ASSEP",
+      "TeacherCode": "STOJA-AYHA",
+      "RoomCode": "E1"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "8ASSER",
+      "TeacherCode": "MEMIS",
+      "RoomCode": "F3"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "8ASSEW",
+      "TeacherCode": "HAMILTON",
+      "RoomCode": "D4"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "8ASSEY",
+      "TeacherCode": "FORD",
+      "RoomCode": "CTC"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "9ASSEB",
+      "TeacherCode": "BOMBARDIER",
+      "RoomCode": "C9"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "9ASSEG",
+      "TeacherCode": "LEE",
+      "RoomCode": "C6"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "9ASSEP",
+      "TeacherCode": "O'LOUGHLIN",
+      "RoomCode": "C4"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "9ASSER",
+      "TeacherCode": "PALMER",
+      "RoomCode": "C8"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "9ASSEW",
+      "TeacherCode": "SMITH",
+      "RoomCode": "C5"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P2",
+      "ClassCode": "9ASSEY",
+      "TeacherCode": "JONES",
+      "RoomCode": "C10"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Cancellation",
+      "Period": "P3",
+      "Year": "11",
+      "Subject": "EMAT"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Cancellation",
+      "Period": "P3",
+      "Year": "12"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "11ENA1",
+      "TeacherCode": "LYONS",
+      "RoomCode": "F7"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "11ENA2",
+      "TeacherCode": "KEITH COLE",
+      "RoomCode": "TP19"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "11ENA3",
+      "TeacherCode": "WILLIAMS",
+      "RoomCode": "F8"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "11ENS1",
+      "TeacherCode": "HOLLAND",
+      "RoomCode": "TP21"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "11ENS2",
+      "TeacherCode": "ROYAL",
+      "RoomCode": "TP20"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "11ENS3",
+      "TeacherCode": "JACKSON",
+      "RoomCode": "F6"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "11ENST1",
+      "TeacherCode": "IBRAHIM",
+      "RoomCode": "F5"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "7DT4",
+      "TeacherCode": "BLACK",
+      "RoomCode": "C5"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "7MATB",
+      "TeacherCode": "SELLIS",
+      "RoomCode": "D8"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "7MATP",
+      "TeacherCode": "HALL",
+      "RoomCode": "F10"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "7MATR",
+      "TeacherCode": "ZHAO",
+      "RoomCode": "F9"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "7MUS5",
+      "TeacherCode": "BOMBARDIER",
+      "RoomCode": "C6"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "7MUS6",
+      "TeacherCode": "O'LOUGHLIN",
+      "RoomCode": "P5"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "7PDHY",
+      "TeacherCode": "MOREIRA",
+      "RoomCode": "COLA_1"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "8HISP",
+      "TeacherCode": "SIDDIQUA",
+      "RoomCode": "D5"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "8MATB",
+      "TeacherCode": "LIU",
+      "RoomCode": "F11"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "8MATR",
+      "TeacherCode": "BANSAL",
+      "RoomCode": "D6"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "8MATW",
+      "TeacherCode": "KIM",
+      "RoomCode": "F12"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "8MATY",
+      "TeacherCode": "YE",
+      "RoomCode": "GP"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "8SCIG",
+      "TeacherCode": "BATTERS",
+      "RoomCode": "E2"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "9COM1",
+      "TeacherCode": "ALI SHAMIM",
+      "RoomCode": "D7"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "9DRA1",
+      "TeacherCode": "BYRNES",
+      "RoomCode": "P4"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "9DT1",
+      "TeacherCode": "MCCANN",
+      "RoomCode": "C3"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "9ITT1",
+      "TeacherCode": "TSERPES",
+      "RoomCode": "C2"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "9JPN1",
+      "TeacherCode": "YIN",
+      "RoomCode": "TP23"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "9PASS2",
+      "TeacherCode": "HAMILTON",
+      "RoomCode": "BBLAB"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "9PSY1",
+      "TeacherCode": "NEWTON-GRE",
+      "RoomCode": "F2"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "9iSTEM1",
+      "TeacherCode": "GREENE",
+      "RoomCode": "C1"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P3",
+      "ClassCode": "HUB",
+      "TeacherCode": "TSOUNAKAS",
+      "RoomCode": "HUB"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Cancellation",
+      "Period": "P4",
+      "Year": "11",
+      "Subject": "EMAT"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Cancellation",
+      "Period": "P4",
+      "Year": "12"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "11ENA1",
+      "TeacherCode": "LYONS",
+      "RoomCode": "F7"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "11ENA2",
+      "TeacherCode": "KEITH COLE",
+      "RoomCode": "TP19"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "11ENA3",
+      "TeacherCode": "WILLIAMS",
+      "RoomCode": "F8"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "11ENS1",
+      "TeacherCode": "HOLLAND",
+      "RoomCode": "TP21"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "11ENS2",
+      "TeacherCode": "ROYAL",
+      "RoomCode": "TP20"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "11ENS3",
+      "TeacherCode": "YE",
+      "RoomCode": "F6"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "11ENST1",
+      "TeacherCode": "SELLIS",
+      "RoomCode": "F5"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "7ENGR",
+      "TeacherCode": "VITANOV",
+      "RoomCode": "P3"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "7GEOB",
+      "TeacherCode": "EAGAN",
+      "RoomCode": "D8"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "7GEOW",
+      "TeacherCode": "GOUDIS",
+      "RoomCode": "D4"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "7GEOY",
+      "TeacherCode": "MEMIS",
+      "RoomCode": "P2"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "7MATP",
+      "TeacherCode": "HALL",
+      "RoomCode": "F10"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "7PDHG",
+      "TeacherCode": "MOREIRA",
+      "RoomCode": "F3"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "8DT2",
+      "TeacherCode": "LEE",
+      "RoomCode": "CTC"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "8HISG",
+      "TeacherCode": "SIDDIQUA",
+      "RoomCode": "D5"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "8HISW",
+      "TeacherCode": "CAMBRIDGE",
+      "RoomCode": "P1"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "8SCIP",
+      "TeacherCode": "SMITH",
+      "RoomCode": "D11"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "8SCIY",
+      "TeacherCode": "ABRAHAM",
+      "RoomCode": "E2"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "8VA1",
+      "TeacherCode": "BASSETT",
+      "RoomCode": "C9"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "8VA3",
+      "TeacherCode": "BOMBARDIER",
+      "RoomCode": "TP24"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "9COM1",
+      "TeacherCode": "ALI SHAMIM",
+      "RoomCode": "D7"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "9DRA1",
+      "TeacherCode": "BYRNES",
+      "RoomCode": "P4"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "9DT1",
+      "TeacherCode": "BARZOVSKI",
+      "RoomCode": "C3"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "9ITT1",
+      "TeacherCode": "TSERPES",
+      "RoomCode": "C2"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "9JPN1",
+      "TeacherCode": "YIN",
+      "RoomCode": "TP23"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "9PASS2",
+      "TeacherCode": "HAMILTON",
+      "RoomCode": "BBLAB"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "9PSY1",
+      "TeacherCode": "NEWTON-GRE",
+      "RoomCode": "F2"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "9iSTEM1",
+      "TeacherCode": "GREENE",
+      "RoomCode": "C1"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P4",
+      "ClassCode": "HUB",
+      "TeacherCode": "CUGALY",
+      "RoomCode": "HUB"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Cancellation",
+      "Period": "P5",
+      "Year": "11",
+      "Subject": "EMAT"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Cancellation",
+      "Period": "P5",
+      "Year": "12"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "11CHEM1",
+      "TeacherCode": "ABRAHAM",
+      "RoomCode": "E1"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "11HFB2",
+      "TeacherCode": "MC HALE",
+      "RoomCode": "D3"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "11HMS1",
+      "TeacherCode": "IBRAHIM",
+      "RoomCode": "A1"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "11LS1",
+      "TeacherCode": "GEORGES",
+      "RoomCode": "D9"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "11PHY2",
+      "TeacherCode": "SMITH",
+      "RoomCode": "D11"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "11PVDI1",
+      "TeacherCode": "BASSETT",
+      "RoomCode": "C9"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "7GEOG",
+      "TeacherCode": "BOMBARDIER",
+      "RoomCode": "D7"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "7GEOP",
+      "TeacherCode": "BYRNES",
+      "RoomCode": "P2"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "7MATW",
+      "TeacherCode": "HALL",
+      "RoomCode": "F8"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "7MATY",
+      "TeacherCode": "YE",
+      "RoomCode": "F9"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "7SCIB",
+      "TeacherCode": "MCCANN",
+      "RoomCode": "D10"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "7SCIR",
+      "TeacherCode": "FULTON",
+      "RoomCode": "BBLAB"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "8DT1",
+      "TeacherCode": "GREENE",
+      "RoomCode": "C1"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "8DT3",
+      "TeacherCode": "HOLLAND",
+      "RoomCode": "CTC"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "8ENGW",
+      "TeacherCode": "LYONS",
+      "RoomCode": "F5"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "8ENGY",
+      "TeacherCode": "VITANOV",
+      "RoomCode": "F7"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "8MATG",
+      "TeacherCode": "BANSAL",
+      "RoomCode": "GP"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "8MATP",
+      "TeacherCode": "ZHAO",
+      "RoomCode": "F12"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "8VA2",
+      "TeacherCode": "PALMER",
+      "RoomCode": "C8"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "9CHI1",
+      "TeacherCode": "LUO",
+      "RoomCode": "P3"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "9COM2",
+      "TeacherCode": "SIDDIQUA",
+      "RoomCode": "D5"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "9CT1",
+      "TeacherCode": "JONES",
+      "RoomCode": "C10"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "9DAN1",
+      "TeacherCode": "TSOUNAKAS",
+      "RoomCode": "P1"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "9FT2",
+      "TeacherCode": "TSERPES",
+      "RoomCode": "D2"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "9MU1",
+      "TeacherCode": "MEMIS",
+      "RoomCode": "C6"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "9PSY2",
+      "TeacherCode": "NEWTON-GRE",
+      "RoomCode": "F2"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "9TT1",
+      "TeacherCode": "BLACK",
+      "RoomCode": "C5"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P5",
+      "ClassCode": "HUB",
+      "TeacherCode": "DJAVADKHAN",
+      "RoomCode": "HUB"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Cancellation",
+      "Period": "P6",
+      "Year": "11",
+      "Subject": "EMAT"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Cancellation",
+      "Period": "P6",
+      "Year": "12"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "11BST1",
+      "TeacherCode": "TSOUNAKAS",
+      "RoomCode": "TP21"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "11ECO1",
+      "TeacherCode": "EAGAN",
+      "RoomCode": "D4"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "11ES1",
+      "TeacherCode": "TSERPES",
+      "RoomCode": "CTC"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "11ITM1",
+      "TeacherCode": "BATTERS",
+      "RoomCode": "C4"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "11LS2",
+      "TeacherCode": "SIDDIQUA",
+      "RoomCode": "D5"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "11MH2",
+      "TeacherCode": "CAMBRIDGE",
+      "RoomCode": "P1"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "11SLR1",
+      "TeacherCode": "HAMILTON",
+      "RoomCode": "A1"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "8CHIR",
+      "TeacherCode": "LUO",
+      "RoomCode": "P3"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "8DT5",
+      "TeacherCode": "LEE",
+      "RoomCode": "C5"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "8DT6",
+      "TeacherCode": "BLACK",
+      "RoomCode": "C10"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "8ENGY",
+      "TeacherCode": "FORD",
+      "RoomCode": "F7"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "8JPNB",
+      "TeacherCode": "YIN",
+      "RoomCode": "GP"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "8MATP",
+      "TeacherCode": "ZHAO",
+      "RoomCode": "F12"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "8VA4",
+      "TeacherCode": "CUGALY",
+      "RoomCode": "C9"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "9MAT1",
+      "TeacherCode": "YE",
+      "RoomCode": "F5"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "9MAT2",
+      "TeacherCode": "BARZOVSKI",
+      "RoomCode": "F11"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "9MAT3",
+      "TeacherCode": "BANSAL",
+      "RoomCode": "F3"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "9MAT4",
+      "TeacherCode": "LIU",
+      "RoomCode": "TP22"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "9MAT5",
+      "TeacherCode": "KIM",
+      "RoomCode": "F9"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "9MAT6",
+      "TeacherCode": "SELLIS",
+      "RoomCode": "D8"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P6",
+      "ClassCode": "HUB",
+      "TeacherCode": "STOJA-AYHA",
+      "RoomCode": "HUB"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Cancellation",
+      "Period": "P7",
+      "Year": "11",
+      "Subject": "EMAT"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Cancellation",
+      "Period": "P7",
+      "Year": "12"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Class",
+      "Period": "P7",
+      "ClassCode": "Rovers",
+      "TeacherCode": "BOMBARDIER",
+      "RoomCode": "P5"
+    },
+    {
+      "Date": "2026-12-09",
+      "Type": "Cancellation",
+      "Period": "Recess",
+      "Year": "11",
+      "Subject": "EMAT"
+    },
+    {
+      "Date": "2026-12-09",
       "Type": "Cancellation",
       "Period": "Recess",
       "Year": "12"
