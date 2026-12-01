@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-11-30T23:19:45.654984+00:00",
+    "generated_at": "2026-12-01T00:29:14.436965+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-01 to 2026-12-08",
@@ -27893,7 +27893,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "9ENGY",
-      "TeacherCode": "KEITH COLE",
+      "TeacherCode": "UNKN",
       "RoomCode": "TP19"
     },
     {
@@ -27938,7 +27938,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "11ENA2",
-      "TeacherCode": "KEITH COLE",
+      "TeacherCode": "UNKN",
       "RoomCode": "TP19"
     },
     {
@@ -28091,7 +28091,7 @@
       "Period": "P6",
       "ClassCode": "8VA3",
       "TeacherCode": "BOMBARDIER",
-      "RoomCode": "TP24"
+      "RoomCode": "C8"
     },
     {
       "Date": "2026-12-02",
