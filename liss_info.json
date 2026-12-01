@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-01T00:29:14.436965+00:00",
+    "generated_at": "2026-12-01T04:15:16.295023+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-01 to 2026-12-08",
@@ -26937,7 +26937,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "9ENGG",
-      "TeacherCode": "BYROM",
+      "TeacherCode": "MOREIRA",
       "RoomCode": "TP22"
     },
     {
@@ -27331,7 +27331,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "7SCIP",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "VITANOV",
       "RoomCode": "D10"
     },
     {
@@ -27387,7 +27387,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "8VA7",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "BASSETT",
       "RoomCode": "C8"
     },
     {
@@ -27560,7 +27560,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "7SCIP",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "VITANOV",
       "RoomCode": "D10"
     },
     {
@@ -27632,7 +27632,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "9ENGW",
-      "TeacherCode": "BYROM",
+      "TeacherCode": "MORRIS",
       "RoomCode": "TP22"
     },
     {
@@ -27869,7 +27869,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "9ENGG",
-      "TeacherCode": "BYROM",
+      "TeacherCode": "CUGALY",
       "RoomCode": "TP22"
     },
     {
@@ -27893,7 +27893,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "9ENGY",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "TSOUNAKAS",
       "RoomCode": "TP19"
     },
     {
@@ -27938,7 +27938,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "11ENA2",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "KEITH COLE",
       "RoomCode": "TP19"
     },
     {
@@ -28058,7 +28058,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "8HISY",
-      "TeacherCode": "VITANOV",
+      "TeacherCode": "TSOUNAKAS",
       "RoomCode": "P2"
     },
     {
@@ -28066,7 +28066,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "8SCIG",
-      "TeacherCode": "TSOUNAKAS",
+      "TeacherCode": "VITANOV",
       "RoomCode": "D12"
     },
     {
@@ -28074,7 +28074,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "8SCIP",
-      "TeacherCode": "MOREIRA",
+      "TeacherCode": "CUGALY",
       "RoomCode": "D11"
     },
     {
@@ -29525,7 +29525,7 @@
       "Period": "P6",
       "ClassCode": "7MUS2",
       "TeacherCode": "BOMBARDIER",
-      "RoomCode": "C6"
+      "RoomCode": "C7"
     },
     {
       "Date": "2026-12-03",
