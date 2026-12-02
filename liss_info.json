@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-02T22:48:39.395882+00:00",
+    "generated_at": "2026-12-02T23:12:48.617412+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-03 to 2026-12-10",
@@ -25797,7 +25797,7 @@
       "Period": "P2",
       "ClassCode": "8VA8",
       "TeacherCode": "BASSETT",
-      "RoomCode": "P6"
+      "RoomCode": "F2"
     },
     {
       "Date": "2026-12-03",
