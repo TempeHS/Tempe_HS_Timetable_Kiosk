@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-02T21:39:49.281794+00:00",
+    "generated_at": "2026-12-02T22:08:00.660535+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-03 to 2026-12-10",
@@ -26017,7 +26017,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "9COM3",
-      "TeacherCode": "BARZOVSKI",
+      "TeacherCode": "LAANANI",
       "RoomCode": "D7"
     },
     {
