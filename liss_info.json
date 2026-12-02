@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-02T22:08:00.660535+00:00",
+    "generated_at": "2026-12-02T22:22:32.495840+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-03 to 2026-12-10",
@@ -27419,7 +27419,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "9SCIB",
-      "TeacherCode": "BARZOVSKI",
+      "TeacherCode": "UNKN",
       "RoomCode": "F7"
     },
     {
@@ -27561,7 +27561,7 @@
       "Period": "P4",
       "ClassCode": "8MATG",
       "TeacherCode": "BANSAL",
-      "RoomCode": "CTC"
+      "RoomCode": "GP"
     },
     {
       "Date": "2026-12-04",
