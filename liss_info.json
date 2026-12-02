@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-02T01:18:24.306424+00:00",
+    "generated_at": "2026-12-02T01:45:13.825394+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-02 to 2026-12-09",
@@ -26721,7 +26721,7 @@
       "Period": "P6",
       "ClassCode": "7PDHY",
       "TeacherCode": "GEORGES",
-      "RoomCode": "GYM_1"
+      "RoomCode": "D9"
     },
     {
       "Date": "2026-12-02",
