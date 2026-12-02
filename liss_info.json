@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-02T22:22:32.495840+00:00",
+    "generated_at": "2026-12-02T22:48:39.395882+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-03 to 2026-12-10",
@@ -28131,7 +28131,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "11SLR1",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "ZHANG",
       "RoomCode": "A1"
     },
     {
@@ -28701,7 +28701,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "8PDHG",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "ZHANG",
       "RoomCode": "GYM_1"
     },
     {
@@ -28842,7 +28842,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "7ENGY",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "FORD",
       "RoomCode": "F8"
     },
     {
@@ -28970,7 +28970,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "9PDHW",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "ZHANG",
       "RoomCode": "GYM_1"
     },
     {
@@ -29324,7 +29324,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "7ENGY",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "FORD",
       "RoomCode": "F5"
     },
     {
@@ -29412,7 +29412,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "8PDHY",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "ZHANG",
       "RoomCode": "F2"
     },
     {
@@ -29701,7 +29701,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "9ENGG",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "FORD",
       "RoomCode": "TP22"
     },
     {
@@ -30396,7 +30396,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "9&10_Basketball_Recreation1",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "FORD",
       "RoomCode": "BBLAB"
     },
     {
@@ -30657,7 +30657,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "9&10_Basketball_Recreation1",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "FORD",
       "RoomCode": "BBLAB"
     },
     {
@@ -31292,7 +31292,7 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "8ASSEY",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "FORD",
       "RoomCode": "CTC"
     },
     {
@@ -32168,7 +32168,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "8ENGY",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "FORD",
       "RoomCode": "F7"
     },
     {
@@ -32513,7 +32513,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "8PDHW",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "ZHANG",
       "RoomCode": "GYM_2"
     },
     {
@@ -32638,7 +32638,7 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "10SCIG",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "FORD",
       "RoomCode": "E2"
     },
     {
@@ -32923,7 +32923,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "11CAFS1",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "ZHANG",
       "RoomCode": "A1"
     },
     {
@@ -33336,7 +33336,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "HUB",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "ZHANG",
       "RoomCode": "HUB"
     },
     {
@@ -33501,7 +33501,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "8ENGY",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "FORD",
       "RoomCode": "F6"
     },
     {
@@ -33581,7 +33581,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "HUB",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "ZHANG",
       "RoomCode": "HUB"
     },
     {
@@ -33610,7 +33610,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "10CHST1",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "ZHANG",
       "RoomCode": "F3"
     },
     {
