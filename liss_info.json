@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-03T21:38:46.659100+00:00",
+    "generated_at": "2026-12-03T22:07:00.095388+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-04 to 2026-12-11",
@@ -26175,7 +26175,7 @@
       "Period": "P4",
       "ClassCode": "9PDHW",
       "TeacherCode": "MOREIRA",
-      "RoomCode": "COLA_1"
+      "RoomCode": "A1"
     },
     {
       "Date": "2026-12-04",
@@ -26364,7 +26364,7 @@
       "Period": "P5",
       "ClassCode": "9PASS1",
       "TeacherCode": "O'LOUGHLIN",
-      "RoomCode": "COLA_2"
+      "RoomCode": "D9"
     },
     {
       "Date": "2026-12-04",
@@ -26489,7 +26489,7 @@
       "Period": "P6",
       "ClassCode": "8PDHW",
       "TeacherCode": "TILLETT",
-      "RoomCode": "COLA_1"
+      "RoomCode": "D7"
     },
     {
       "Date": "2026-12-04",
@@ -26497,7 +26497,7 @@
       "Period": "P6",
       "ClassCode": "8PDHY",
       "TeacherCode": "O'LOUGHLIN",
-      "RoomCode": "COLA_1"
+      "RoomCode": "D9"
     },
     {
       "Date": "2026-12-04",
