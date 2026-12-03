@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-03T20:35:40.406245+00:00",
+    "generated_at": "2026-12-03T21:38:03.480174+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-04 to 2026-12-11",
@@ -25797,7 +25797,7 @@
       "Period": "P2",
       "ClassCode": "9PDHP",
       "TeacherCode": "BOMBARDIER",
-      "RoomCode": "TP23"
+      "RoomCode": "C8"
     },
     {
       "Date": "2026-12-04",
