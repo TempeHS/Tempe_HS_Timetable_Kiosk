@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-02T23:12:48.617412+00:00",
+    "generated_at": "2026-12-03T00:28:10.297012+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-03 to 2026-12-10",
@@ -25954,7 +25954,7 @@
       "Period": "P3",
       "ClassCode": "7VA9",
       "TeacherCode": "BYRNES",
-      "RoomCode": "P6"
+      "RoomCode": "F7"
     },
     {
       "Date": "2026-12-03",
@@ -26058,7 +26058,7 @@
       "Period": "P3",
       "ClassCode": "9PDM1",
       "TeacherCode": "ESPEJEL",
-      "RoomCode": "F12"
+      "RoomCode": "C8"
     },
     {
       "Date": "2026-12-03",
