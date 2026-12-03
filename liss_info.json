@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-03T02:31:15.532400+00:00",
+    "generated_at": "2026-12-03T02:53:51.643858+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-03 to 2026-12-10",
@@ -26721,7 +26721,7 @@
       "Period": "P6",
       "ClassCode": "8SCIB",
       "TeacherCode": "CUGALY",
-      "RoomCode": "D12"
+      "RoomCode": "D10"
     },
     {
       "Date": "2026-12-03",
