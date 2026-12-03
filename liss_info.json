@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-03T02:53:51.643858+00:00",
+    "generated_at": "2026-12-03T03:53:41.050173+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-03 to 2026-12-10",
@@ -26922,7 +26922,7 @@
       "Period": "P1",
       "ClassCode": "11CHEM2",
       "TeacherCode": "OWEN",
-      "RoomCode": "D12"
+      "RoomCode": "E1"
     },
     {
       "Date": "2026-12-04",
@@ -27103,7 +27103,7 @@
       "Period": "P2",
       "ClassCode": "11CHEM2",
       "TeacherCode": "OWEN",
-      "RoomCode": "D12"
+      "RoomCode": "E1"
     },
     {
       "Date": "2026-12-04",
@@ -27191,7 +27191,7 @@
       "Period": "P2",
       "ClassCode": "8SCIY",
       "TeacherCode": "ABRAHAM",
-      "RoomCode": "E1"
+      "RoomCode": "D12"
     },
     {
       "Date": "2026-12-04",
