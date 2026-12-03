@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-03T22:07:00.095388+00:00",
+    "generated_at": "2026-12-03T23:13:04.631419+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-04 to 2026-12-11",
@@ -26316,7 +26316,7 @@
       "Period": "P5",
       "ClassCode": "8PDHR",
       "TeacherCode": "PALMER",
-      "RoomCode": "COLA_1"
+      "RoomCode": "C8"
     },
     {
       "Date": "2026-12-04",
