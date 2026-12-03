@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-03T00:28:10.297012+00:00",
+    "generated_at": "2026-12-03T01:06:34.112217+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-03 to 2026-12-10",
@@ -30976,7 +30976,7 @@
       "Period": "P1",
       "ClassCode": "7MATG",
       "TeacherCode": "HALL",
-      "RoomCode": "LIB_CLASS"
+      "RoomCode": "E1"
     },
     {
       "Date": "2026-12-09",
@@ -31088,7 +31088,7 @@
       "Period": "P1",
       "ClassCode": "9GEOG",
       "TeacherCode": "MEMIS",
-      "RoomCode": "P1"
+      "RoomCode": "E3"
     },
     {
       "Date": "2026-12-09",
@@ -31096,7 +31096,7 @@
       "Period": "P1",
       "ClassCode": "9GEOR",
       "TeacherCode": "TSOUNAKAS",
-      "RoomCode": "P2"
+      "RoomCode": "D6"
     },
     {
       "Date": "2026-12-09",
@@ -31261,7 +31261,7 @@
       "Period": "P2",
       "ClassCode": "8ASSEG",
       "TeacherCode": "JACKSON",
-      "RoomCode": "GP"
+      "RoomCode": "D6"
     },
     {
       "Date": "2026-12-09",
@@ -31285,7 +31285,7 @@
       "Period": "P2",
       "ClassCode": "8ASSEW",
       "TeacherCode": "HAMILTON",
-      "RoomCode": "D4"
+      "RoomCode": "E3"
     },
     {
       "Date": "2026-12-09",
@@ -31506,7 +31506,7 @@
       "Period": "P3",
       "ClassCode": "8MATY",
       "TeacherCode": "YE",
-      "RoomCode": "GP"
+      "RoomCode": "F3"
     },
     {
       "Date": "2026-12-09",
@@ -31554,7 +31554,7 @@
       "Period": "P3",
       "ClassCode": "9JPN1",
       "TeacherCode": "YIN",
-      "RoomCode": "TP23"
+      "RoomCode": "GP"
     },
     {
       "Date": "2026-12-09",
@@ -31671,7 +31671,7 @@
       "Period": "P4",
       "ClassCode": "7GEOB",
       "TeacherCode": "EAGAN",
-      "RoomCode": "D8"
+      "RoomCode": "D6"
     },
     {
       "Date": "2026-12-09",
@@ -31759,7 +31759,7 @@
       "Period": "P4",
       "ClassCode": "8VA3",
       "TeacherCode": "BOMBARDIER",
-      "RoomCode": "TP24"
+      "RoomCode": "C8"
     },
     {
       "Date": "2026-12-09",
@@ -31799,7 +31799,7 @@
       "Period": "P4",
       "ClassCode": "9JPN1",
       "TeacherCode": "YIN",
-      "RoomCode": "TP23"
+      "RoomCode": "GP"
     },
     {
       "Date": "2026-12-09",
@@ -31900,7 +31900,7 @@
       "Period": "P5",
       "ClassCode": "7GEOG",
       "TeacherCode": "BOMBARDIER",
-      "RoomCode": "D7"
+      "RoomCode": "E3"
     },
     {
       "Date": "2026-12-09",
@@ -31908,7 +31908,7 @@
       "Period": "P5",
       "ClassCode": "7GEOP",
       "TeacherCode": "BYRNES",
-      "RoomCode": "P2"
+      "RoomCode": "D6"
     },
     {
       "Date": "2026-12-09",
@@ -32097,7 +32097,7 @@
       "Period": "P6",
       "ClassCode": "11ECO1",
       "TeacherCode": "EAGAN",
-      "RoomCode": "D4"
+      "RoomCode": "D6"
     },
     {
       "Date": "2026-12-09",
