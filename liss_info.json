@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-03T23:25:55.344853+00:00",
+    "generated_at": "2026-12-04T01:28:03.075502+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-04 to 2026-12-11",
@@ -26658,7 +26658,7 @@
       "Period": "P1",
       "ClassCode": "11ECO1",
       "TeacherCode": "EAGAN",
-      "RoomCode": "D8"
+      "RoomCode": "D6"
     },
     {
       "Date": "2026-12-07",
@@ -26826,7 +26826,7 @@
       "Period": "P1",
       "ClassCode": "9GEOP",
       "TeacherCode": "WHITE",
-      "RoomCode": "D9"
+      "RoomCode": "E3"
     },
     {
       "Date": "2026-12-07",
@@ -26857,7 +26857,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "HUB",
-      "TeacherCode": "DJAVADKHAN",
+      "TeacherCode": "UNKN",
       "RoomCode": "HUB"
     },
     {
@@ -27196,7 +27196,7 @@
       "Period": "P3",
       "ClassCode": "7GEOG",
       "TeacherCode": "MEMIS",
-      "RoomCode": "D7"
+      "RoomCode": "E3"
     },
     {
       "Date": "2026-12-07",
@@ -27614,7 +27614,7 @@
       "Period": "P5",
       "ClassCode": "11MH1",
       "TeacherCode": "WHITE",
-      "RoomCode": "E1"
+      "RoomCode": "E3"
     },
     {
       "Date": "2026-12-07",
@@ -27637,7 +27637,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "7ENGW",
-      "TeacherCode": "TAOUBE",
+      "TeacherCode": "UNKN",
       "RoomCode": "F5"
     },
     {
@@ -27758,7 +27758,7 @@
       "Period": "P5",
       "ClassCode": "9GEOR",
       "TeacherCode": "KAPPAS",
-      "RoomCode": "D8"
+      "RoomCode": "D6"
     },
     {
       "Date": "2026-12-07",
@@ -27851,7 +27851,7 @@
       "Period": "P6",
       "ClassCode": "11MAT1",
       "TeacherCode": "LIU",
-      "RoomCode": "LIB_CLASS"
+      "RoomCode": "F12"
     },
     {
       "Date": "2026-12-07",
@@ -27891,7 +27891,7 @@
       "Period": "P6",
       "ClassCode": "7ENGY",
       "TeacherCode": "FORD",
-      "RoomCode": "F5"
+      "RoomCode": "E3"
     },
     {
       "Date": "2026-12-07",
@@ -27899,7 +27899,7 @@
       "Period": "P6",
       "ClassCode": "7GEOB",
       "TeacherCode": "EAGAN",
-      "RoomCode": "P1"
+      "RoomCode": "D6"
     },
     {
       "Date": "2026-12-07",
@@ -28156,7 +28156,7 @@
       "Period": "P1",
       "ClassCode": "11BST2",
       "TeacherCode": "MEMIS",
-      "RoomCode": "LIB_CLASS"
+      "RoomCode": "D6"
     },
     {
       "Date": "2026-12-08",
@@ -28235,7 +28235,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "7ENGW",
-      "TeacherCode": "TAOUBE",
+      "TeacherCode": "UNKN",
       "RoomCode": "F5"
     },
     {
@@ -28267,7 +28267,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "9ENGG",
-      "TeacherCode": "FORD",
+      "TeacherCode": "UNKN",
       "RoomCode": "TP22"
     },
     {
@@ -28276,7 +28276,7 @@
       "Period": "P1",
       "ClassCode": "9GEOP",
       "TeacherCode": "WHITE",
-      "RoomCode": "P1"
+      "RoomCode": "E3"
     },
     {
       "Date": "2026-12-08",
@@ -28385,7 +28385,7 @@
       "Period": "P2",
       "ClassCode": "11MH1",
       "TeacherCode": "WHITE",
-      "RoomCode": "P1"
+      "RoomCode": "E3"
     },
     {
       "Date": "2026-12-08",
@@ -28417,7 +28417,7 @@
       "Period": "P2",
       "ClassCode": "7GEOB",
       "TeacherCode": "EAGAN",
-      "RoomCode": "D8"
+      "RoomCode": "D6"
     },
     {
       "Date": "2026-12-08",
@@ -28480,7 +28480,7 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "9DAN1",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "MCCALMONT",
       "RoomCode": "D4"
     },
     {
@@ -28542,7 +28542,7 @@
       "Period": "P3",
       "ClassCode": "11BST1",
       "TeacherCode": "TSOUNAKAS",
-      "RoomCode": "P2"
+      "RoomCode": "E3"
     },
     {
       "Date": "2026-12-08",
@@ -28550,7 +28550,7 @@
       "Period": "P3",
       "ClassCode": "11ECO1",
       "TeacherCode": "EAGAN",
-      "RoomCode": "D8"
+      "RoomCode": "D6"
     },
     {
       "Date": "2026-12-08",
@@ -28955,7 +28955,7 @@
       "Period": "P4",
       "ClassCode": "7&8_Volleyball_Boys1",
       "TeacherCode": "IBRAHIM",
-      "RoomCode": "P6"
+      "RoomCode": "D6"
     },
     {
       "Date": "2026-12-08",
@@ -29216,7 +29216,7 @@
       "Period": "P5",
       "ClassCode": "7&8_Volleyball_Boys1",
       "TeacherCode": "IBRAHIM",
-      "RoomCode": "P6"
+      "RoomCode": "D6"
     },
     {
       "Date": "2026-12-08",
@@ -29231,7 +29231,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "9&10_Basketball_Recreation2",
-      "TeacherCode": "UNKN",
+      "TeacherCode": "MCCALMONT",
       "RoomCode": "D5"
     },
     {
@@ -30601,7 +30601,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "9FT2",
-      "TeacherCode": "TSERPES",
+      "TeacherCode": "UNKN",
       "RoomCode": "D2"
     },
     {
@@ -31204,7 +31204,7 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "10SCIG",
-      "TeacherCode": "FORD",
+      "TeacherCode": "UNKN",
       "RoomCode": "E2"
     },
     {
