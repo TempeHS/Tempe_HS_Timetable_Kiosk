@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-04T01:28:03.075502+00:00",
+    "generated_at": "2026-12-04T02:24:10.235361+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-04 to 2026-12-11",
@@ -26432,7 +26432,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "11ENS1",
-      "TeacherCode": "HOLLAND",
+      "TeacherCode": "BYROM",
       "RoomCode": "TP21"
     },
     {
