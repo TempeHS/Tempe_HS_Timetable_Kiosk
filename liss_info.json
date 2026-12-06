@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-06T20:31:19.121857+00:00",
+    "generated_at": "2026-12-06T20:46:19.691868+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-07 to 2026-12-14",
@@ -25908,7 +25908,7 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "9SCIR",
-      "TeacherCode": "OWEN",
+      "TeacherCode": "O'FLYNN",
       "RoomCode": "E2"
     },
     {
@@ -26624,7 +26624,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "11BIO2",
-      "TeacherCode": "VITANOV",
+      "TeacherCode": "OWEN",
       "RoomCode": "BBLAB"
     },
     {
