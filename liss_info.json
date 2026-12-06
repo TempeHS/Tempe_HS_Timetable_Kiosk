@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-06T20:46:19.691868+00:00",
+    "generated_at": "2026-12-06T21:09:29.118496+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-07 to 2026-12-14",
@@ -25520,7 +25520,7 @@
       "Period": "P1",
       "ClassCode": "7DRA6",
       "TeacherCode": "BYRNES",
-      "RoomCode": "COLJONES"
+      "RoomCode": "P4"
     },
     {
       "Date": "2026-12-07",
