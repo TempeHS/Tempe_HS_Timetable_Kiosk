@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-06T21:09:29.118496+00:00",
+    "generated_at": "2026-12-06T22:05:25.576854+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-07 to 2026-12-14",
@@ -26744,7 +26744,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "8CHIG",
-      "TeacherCode": "ROYAL",
+      "TeacherCode": "ZHANG",
       "RoomCode": "P3"
     },
     {
@@ -26776,7 +26776,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "8HISP",
-      "TeacherCode": "KEITH COLE",
+      "TeacherCode": "VITANOV",
       "RoomCode": "D5"
     },
     {
@@ -26792,7 +26792,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "8PDHY",
-      "TeacherCode": "ZHANG",
+      "TeacherCode": "NEWTON-GRE",
       "RoomCode": "F2"
     },
     {
@@ -30946,7 +30946,7 @@
       "Period": "P5",
       "ClassCode": "9SCIR",
       "TeacherCode": "ZHAO",
-      "RoomCode": "E1"
+      "RoomCode": "F10"
     },
     {
       "Date": "2026-12-10",
