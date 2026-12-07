@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-07T21:49:36.707907+00:00",
+    "generated_at": "2026-12-07T23:49:20.453787+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-08 to 2026-12-15",
@@ -31463,7 +31463,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "7GEOG",
-      "TeacherCode": "LITTLE",
+      "TeacherCode": "MEMIS",
       "RoomCode": "D7"
     },
     {
@@ -32350,7 +32350,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "7ENGY",
-      "TeacherCode": "LITTLE",
+      "TeacherCode": "UNKN",
       "RoomCode": "D4"
     },
     {
@@ -32960,7 +32960,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "7ENGP",
-      "TeacherCode": "LITTLE",
+      "TeacherCode": "UNKN",
       "RoomCode": "F6"
     },
     {
@@ -33859,7 +33859,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "11BST1",
-      "TeacherCode": "LITTLE",
+      "TeacherCode": "KAPPAS",
       "RoomCode": "TP21"
     },
     {
@@ -34240,7 +34240,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "9&10_Basketball_Recreation1",
-      "TeacherCode": "LITTLE",
+      "TeacherCode": "UNKN",
       "RoomCode": "BBLAB"
     },
     {
@@ -34509,7 +34509,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "9&10_Basketball_Recreation1",
-      "TeacherCode": "LITTLE",
+      "TeacherCode": "UNKN",
       "RoomCode": "BBLAB"
     },
     {
