@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-07T20:31:28.783980+00:00",
+    "generated_at": "2026-12-07T21:10:18.846560+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-08 to 2026-12-15",
@@ -25544,7 +25544,7 @@
       "Period": "P1",
       "ClassCode": "7ENGB",
       "TeacherCode": "ROYAL",
-      "RoomCode": "GP"
+      "RoomCode": "F2"
     },
     {
       "Date": "2026-12-08",
@@ -25624,7 +25624,7 @@
       "Period": "P1",
       "ClassCode": "9SCIY",
       "TeacherCode": "GEORGES",
-      "RoomCode": "TP20"
+      "RoomCode": "D9"
     },
     {
       "Date": "2026-12-08",
