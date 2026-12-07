@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-06T22:05:25.576854+00:00",
+    "generated_at": "2026-12-07T00:50:10.671665+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-07 to 2026-12-14",
@@ -29083,7 +29083,7 @@
       "Period": "P4",
       "ClassCode": "7PDHG",
       "TeacherCode": "MOREIRA",
-      "RoomCode": "F3"
+      "RoomCode": "COLA_1"
     },
     {
       "Date": "2026-12-09",
