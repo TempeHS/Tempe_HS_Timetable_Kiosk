@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-08T22:05:17.086437+00:00",
+    "generated_at": "2026-12-08T22:47:57.466824+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-09 to 2026-12-16",
@@ -26953,7 +26953,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "10DT1",
-      "TeacherCode": "LEE",
+      "TeacherCode": "UNKN",
       "RoomCode": "C3"
     },
     {
@@ -26985,7 +26985,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "10PSY2",
-      "TeacherCode": "NEWTON-GRE",
+      "TeacherCode": "UNKN",
       "RoomCode": "F3"
     },
     {
@@ -27302,7 +27302,7 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "8DT5",
-      "TeacherCode": "LEE",
+      "TeacherCode": "UNKN",
       "RoomCode": "C5"
     },
     {
@@ -27351,7 +27351,7 @@
       "Period": "P2",
       "ClassCode": "8VA8",
       "TeacherCode": "BASSETT",
-      "RoomCode": "P6"
+      "RoomCode": "P4"
     },
     {
       "Date": "2026-12-10",
@@ -27483,7 +27483,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "10PSY1",
-      "TeacherCode": "NEWTON-GRE",
+      "TeacherCode": "UNKN",
       "RoomCode": "F2"
     },
     {
@@ -28077,7 +28077,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "8DT2",
-      "TeacherCode": "LEE",
+      "TeacherCode": "UNKN",
       "RoomCode": "CTC"
     },
     {
