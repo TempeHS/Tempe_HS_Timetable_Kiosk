@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-08T00:19:58.625210+00:00",
+    "generated_at": "2026-12-08T00:45:51.231538+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-08 to 2026-12-15",
@@ -17,7 +17,7 @@
       9,
       10
     ],
-    "total_daily_changes": 1180,
+    "total_daily_changes": 1178,
     "note": "Generated from Sentral API timetable endpoints for LISS integration"
   },
   "timetable_data": [
@@ -25551,7 +25551,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "7ENGW",
-      "TeacherCode": "FORD",
+      "TeacherCode": "UNKN",
       "RoomCode": "F5"
     },
     {
@@ -25583,7 +25583,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "9ENGG",
-      "TeacherCode": "TSOUNAKAS",
+      "TeacherCode": "UNKN",
       "RoomCode": "TP22"
     },
     {
@@ -25615,7 +25615,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "9SCIW",
-      "TeacherCode": "MCCALMONT",
+      "TeacherCode": "UNKN",
       "RoomCode": "D11"
     },
     {
@@ -25631,7 +25631,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "HUB",
-      "TeacherCode": "MOREIRA",
+      "TeacherCode": "UNKN",
       "RoomCode": "HUB"
     },
     {
@@ -25692,7 +25692,7 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "11HMS2",
-      "TeacherCode": "TSOUNAKAS",
+      "TeacherCode": "UNKN",
       "RoomCode": "F3"
     },
     {
@@ -25796,7 +25796,7 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "9DAN1",
-      "TeacherCode": "MCCALMONT",
+      "TeacherCode": "UNKN",
       "RoomCode": "D4"
     },
     {
@@ -25857,7 +25857,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "11BST1",
-      "TeacherCode": "TSOUNAKAS",
+      "TeacherCode": "UNKN",
       "RoomCode": "E3"
     },
     {
@@ -26033,7 +26033,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "9ENGP",
-      "TeacherCode": "FORD",
+      "TeacherCode": "UNKN",
       "RoomCode": "F5"
     },
     {
@@ -26057,7 +26057,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "9PDHY",
-      "TeacherCode": "MOREIRA",
+      "TeacherCode": "UNKN",
       "RoomCode": "GYM_1"
     },
     {
@@ -26150,7 +26150,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "11ENST1",
-      "TeacherCode": "MCCALMONT",
+      "TeacherCode": "UNKN",
       "RoomCode": "F5"
     },
     {
@@ -26182,7 +26182,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "7&8_House_Sport1",
-      "TeacherCode": "MOREIRA",
+      "TeacherCode": "UNKN",
       "RoomCode": "C3"
     },
     {
@@ -26278,7 +26278,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "9&10_Basketball_Recreation1",
-      "TeacherCode": "FORD",
+      "TeacherCode": "UNKN",
       "RoomCode": "BBLAB"
     },
     {
@@ -26294,7 +26294,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "9&10_Gym&Weights1",
-      "TeacherCode": "TSOUNAKAS",
+      "TeacherCode": "UNKN",
       "RoomCode": "GP"
     },
     {
@@ -26443,7 +26443,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "7&8_House_Sport1",
-      "TeacherCode": "MOREIRA",
+      "TeacherCode": "UNKN",
       "RoomCode": "C3"
     },
     {
@@ -26539,7 +26539,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "9&10_Basketball_Recreation1",
-      "TeacherCode": "FORD",
+      "TeacherCode": "UNKN",
       "RoomCode": "BBLAB"
     },
     {
@@ -26547,7 +26547,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "9&10_Basketball_Recreation2",
-      "TeacherCode": "MCCALMONT",
+      "TeacherCode": "UNKN",
       "RoomCode": "D5"
     },
     {
@@ -26627,7 +26627,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "HUB",
-      "TeacherCode": "TSOUNAKAS",
+      "TeacherCode": "UNKN",
       "RoomCode": "HUB"
     },
     {
@@ -26655,14 +26655,6 @@
       "Date": "2026-12-08",
       "Type": "Class",
       "Period": "P6",
-      "ClassCode": "11MAXX1",
-      "TeacherCode": "PALEOLOGOS",
-      "RoomCode": ""
-    },
-    {
-      "Date": "2026-12-08",
-      "Type": "Class",
-      "Period": "P6",
       "ClassCode": "HW",
       "TeacherCode": "UNKN",
       "RoomCode": "D10"
@@ -26679,14 +26671,6 @@
       "Type": "Cancellation",
       "Period": "P7",
       "Year": "12"
-    },
-    {
-      "Date": "2026-12-08",
-      "Type": "Class",
-      "Period": "P7",
-      "ClassCode": "11MAXX1",
-      "TeacherCode": "PALEOLOGOS",
-      "RoomCode": ""
     },
     {
       "Date": "2026-12-08",
@@ -26889,7 +26873,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "7PDHW",
-      "TeacherCode": "MOREIRA",
+      "TeacherCode": "UNKN",
       "RoomCode": "F2"
     },
     {
@@ -26977,7 +26961,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "9GEOR",
-      "TeacherCode": "TSOUNAKAS",
+      "TeacherCode": "UNKN",
       "RoomCode": "D6"
     },
     {
@@ -27110,7 +27094,7 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "7GRIT4",
-      "TeacherCode": "MOREIRA",
+      "TeacherCode": "UNKN",
       "RoomCode": "D7"
     },
     {
@@ -27291,7 +27275,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "11ENST1",
-      "TeacherCode": "IBRAHIM",
+      "TeacherCode": "UNKN",
       "RoomCode": "F5"
     },
     {
@@ -27347,7 +27331,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "7PDHY",
-      "TeacherCode": "MOREIRA",
+      "TeacherCode": "UNKN",
       "RoomCode": "COLA_1"
     },
     {
@@ -27355,7 +27339,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "8HISP",
-      "TeacherCode": "SIDDIQUA",
+      "TeacherCode": "UNKN",
       "RoomCode": "D5"
     },
     {
@@ -27528,7 +27512,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "11ENS3",
-      "TeacherCode": "YE",
+      "TeacherCode": "UNKN",
       "RoomCode": "F6"
     },
     {
@@ -27536,7 +27520,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "11ENST1",
-      "TeacherCode": "SELLIS",
+      "TeacherCode": "UNKN",
       "RoomCode": "F5"
     },
     {
@@ -27544,7 +27528,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "7ENGR",
-      "TeacherCode": "VITANOV",
+      "TeacherCode": "UNKN",
       "RoomCode": "P3"
     },
     {
@@ -27584,7 +27568,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "7PDHG",
-      "TeacherCode": "MOREIRA",
+      "TeacherCode": "UNKN",
       "RoomCode": "COLA_1"
     },
     {
@@ -27600,7 +27584,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "8HISG",
-      "TeacherCode": "SIDDIQUA",
+      "TeacherCode": "UNKN",
       "RoomCode": "D5"
     },
     {
@@ -27853,7 +27837,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "8ENGY",
-      "TeacherCode": "VITANOV",
+      "TeacherCode": "UNKN",
       "RoomCode": "F7"
     },
     {
@@ -27893,7 +27877,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "9COM2",
-      "TeacherCode": "SIDDIQUA",
+      "TeacherCode": "UNKN",
       "RoomCode": "D5"
     },
     {
@@ -27970,7 +27954,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "11BST1",
-      "TeacherCode": "ZHANG",
+      "TeacherCode": "UNKN",
       "RoomCode": "TP21"
     },
     {
@@ -28002,7 +27986,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "11LS2",
-      "TeacherCode": "SIDDIQUA",
+      "TeacherCode": "UNKN",
       "RoomCode": "D5"
     },
     {
@@ -28010,7 +27994,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "11MH2",
-      "TeacherCode": "TSOUNAKAS",
+      "TeacherCode": "UNKN",
       "RoomCode": "P1"
     },
     {
@@ -28050,7 +28034,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "8ENGY",
-      "TeacherCode": "FORD",
+      "TeacherCode": "UNKN",
       "RoomCode": "F7"
     },
     {
@@ -28259,7 +28243,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "10OHS1",
-      "TeacherCode": "WHITE",
+      "TeacherCode": "UNKN",
       "RoomCode": "LIB_OHS"
     },
     {
@@ -28395,7 +28379,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "8PDHW",
-      "TeacherCode": "ZHANG",
+      "TeacherCode": "UNKN",
       "RoomCode": "GYM_2"
     },
     {
@@ -28411,7 +28395,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "9CHST1",
-      "TeacherCode": "MOREIRA",
+      "TeacherCode": "UNKN",
       "RoomCode": "A1"
     },
     {
@@ -28504,7 +28488,7 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "10PDHP",
-      "TeacherCode": "MOREIRA",
+      "TeacherCode": "UNKN",
       "RoomCode": "F2"
     },
     {
@@ -28552,7 +28536,7 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "11BST1",
-      "TeacherCode": "TSOUNAKAS",
+      "TeacherCode": "UNKN",
       "RoomCode": "TP21"
     },
     {
@@ -28576,7 +28560,7 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "11LS2",
-      "TeacherCode": "SIDDIQUA",
+      "TeacherCode": "UNKN",
       "RoomCode": "D5"
     },
     {
@@ -28712,7 +28696,7 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "HUB",
-      "TeacherCode": "VITANOV",
+      "TeacherCode": "UNKN",
       "RoomCode": "HUB"
     },
     {
@@ -28733,7 +28717,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "10COM3",
-      "TeacherCode": "TSOUNAKAS",
+      "TeacherCode": "UNKN",
       "RoomCode": "P1"
     },
     {
@@ -28805,7 +28789,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "11CAFS1",
-      "TeacherCode": "ZHANG",
+      "TeacherCode": "UNKN",
       "RoomCode": "A1"
     },
     {
@@ -28845,7 +28829,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "11MH1",
-      "TeacherCode": "WHITE",
+      "TeacherCode": "UNKN",
       "RoomCode": "E3"
     },
     {
@@ -28917,7 +28901,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "9COM2",
-      "TeacherCode": "SIDDIQUA",
+      "TeacherCode": "UNKN",
       "RoomCode": "D5"
     },
     {
@@ -28957,7 +28941,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "9PSY2",
-      "TeacherCode": "MOREIRA",
+      "TeacherCode": "UNKN",
       "RoomCode": "F5"
     },
     {
@@ -28973,7 +28957,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "HUB",
-      "TeacherCode": "VITANOV",
+      "TeacherCode": "UNKN",
       "RoomCode": "HUB"
     },
     {
@@ -29162,7 +29146,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "9COM2",
-      "TeacherCode": "SIDDIQUA",
+      "TeacherCode": "UNKN",
       "RoomCode": "D5"
     },
     {
@@ -29178,7 +29162,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "9DAN1",
-      "TeacherCode": "MOREIRA",
+      "TeacherCode": "UNKN",
       "RoomCode": "D4"
     },
     {
@@ -29383,7 +29367,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "8ENGY",
-      "TeacherCode": "FORD",
+      "TeacherCode": "UNKN",
       "RoomCode": "F6"
     },
     {
@@ -29391,7 +29375,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "8HISP",
-      "TeacherCode": "SIDDIQUA",
+      "TeacherCode": "UNKN",
       "RoomCode": "D5"
     },
     {
@@ -29415,7 +29399,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "9GEOW",
-      "TeacherCode": "TSOUNAKAS",
+      "TeacherCode": "UNKN",
       "RoomCode": "D7"
     },
     {
@@ -29431,7 +29415,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "9SCIG",
-      "TeacherCode": "VITANOV",
+      "TeacherCode": "UNKN",
       "RoomCode": "D11"
     },
     {
@@ -29463,7 +29447,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "HUB",
-      "TeacherCode": "ZHANG",
+      "TeacherCode": "UNKN",
       "RoomCode": "HUB"
     },
     {
@@ -29660,7 +29644,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "9ENGW",
-      "TeacherCode": "VITANOV",
+      "TeacherCode": "UNKN",
       "RoomCode": "TP22"
     },
     {
@@ -29676,7 +29660,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "9GEOR",
-      "TeacherCode": "TSOUNAKAS",
+      "TeacherCode": "UNKN",
       "RoomCode": "D4"
     },
     {
@@ -29797,7 +29781,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "10COM3",
-      "TeacherCode": "TSOUNAKAS",
+      "TeacherCode": "UNKN",
       "RoomCode": "D6"
     },
     {
@@ -29829,7 +29813,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "10MU1",
-      "TeacherCode": "O'LOUGHLIN",
+      "TeacherCode": "UNKN",
       "RoomCode": "P5"
     },
     {
@@ -29837,7 +29821,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "10PASS2",
-      "TeacherCode": "FORD",
+      "TeacherCode": "UNKN",
       "RoomCode": "COLA_1"
     },
     {
@@ -29998,7 +29982,7 @@
       "Period": "P1",
       "ClassCode": "9PDHP",
       "TeacherCode": "BLACK",
-      "RoomCode": "COLA_2"
+      "RoomCode": ""
     },
     {
       "Date": "2026-12-11",
@@ -30021,7 +30005,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "HUB",
-      "TeacherCode": "VITANOV",
+      "TeacherCode": "UNKN",
       "RoomCode": "HUB"
     },
     {
@@ -30154,7 +30138,7 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "8HISG",
-      "TeacherCode": "TSOUNAKAS",
+      "TeacherCode": "UNKN",
       "RoomCode": "D5"
     },
     {
@@ -30242,8 +30226,8 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "9PASS2",
-      "TeacherCode": "O'LOUGHLIN",
-      "RoomCode": "COLA_2"
+      "TeacherCode": "UNKN",
+      "RoomCode": ""
     },
     {
       "Date": "2026-12-11",
@@ -30440,14 +30424,14 @@
       "Period": "P3",
       "ClassCode": "8PDHR",
       "TeacherCode": "PALMER",
-      "RoomCode": "COLA_2"
+      "RoomCode": ""
     },
     {
       "Date": "2026-12-11",
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "8PDHY",
-      "TeacherCode": "FORD",
+      "TeacherCode": "UNKN",
       "RoomCode": "COLA_1"
     },
     {
@@ -30455,7 +30439,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "9GEOR",
-      "TeacherCode": "TSOUNAKAS",
+      "TeacherCode": "UNKN",
       "RoomCode": "E3"
     },
     {
@@ -30487,7 +30471,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "9SCIG",
-      "TeacherCode": "VITANOV",
+      "TeacherCode": "UNKN",
       "RoomCode": "D11"
     },
     {
@@ -30676,7 +30660,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "8PDHW",
-      "TeacherCode": "O'LOUGHLIN",
+      "TeacherCode": "UNKN",
       "RoomCode": "GP"
     },
     {
@@ -30700,7 +30684,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "9ENGG",
-      "TeacherCode": "VITANOV",
+      "TeacherCode": "UNKN",
       "RoomCode": "TP22"
     },
     {
@@ -30724,7 +30708,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "9GEOW",
-      "TeacherCode": "TSOUNAKAS",
+      "TeacherCode": "UNKN",
       "RoomCode": "E3"
     },
     {
@@ -30732,7 +30716,7 @@
       "Type": "Class",
       "Period": "P4",
       "ClassCode": "9PDHR",
-      "TeacherCode": "FORD",
+      "TeacherCode": "UNKN",
       "RoomCode": "COLA_1"
     },
     {
@@ -30793,7 +30777,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "10PEER1",
-      "TeacherCode": "VITANOV",
+      "TeacherCode": "UNKN",
       "RoomCode": "LIB_CLASS"
     },
     {
@@ -30929,7 +30913,7 @@
       "Type": "Class",
       "Period": "P5",
       "ClassCode": "9CHST1",
-      "TeacherCode": "FORD",
+      "TeacherCode": "UNKN",
       "RoomCode": "A1"
     },
     {
@@ -31062,7 +31046,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "10PDHW",
-      "TeacherCode": "O'LOUGHLIN",
+      "TeacherCode": "UNKN",
       "RoomCode": "F2"
     },
     {
@@ -31190,7 +31174,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "9CHST1",
-      "TeacherCode": "FORD",
+      "TeacherCode": "UNKN",
       "RoomCode": "A1"
     },
     {
@@ -31231,7 +31215,7 @@
       "Period": "P6",
       "ClassCode": "9PASS1",
       "TeacherCode": "MEMIS",
-      "RoomCode": "COLA_2"
+      "RoomCode": ""
     },
     {
       "Date": "2026-12-11",
@@ -33631,7 +33615,7 @@
       "Period": "P2",
       "ClassCode": "7PDHG",
       "TeacherCode": "MCGUINNESS",
-      "RoomCode": "COLA_2"
+      "RoomCode": ""
     },
     {
       "Date": "2026-12-15",
