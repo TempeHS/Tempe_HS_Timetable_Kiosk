@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-08T20:31:33.242554+00:00",
+    "generated_at": "2026-12-08T21:10:13.220464+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-09 to 2026-12-16",
@@ -26097,7 +26097,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "8SCIG",
-      "TeacherCode": "GEORGES",
+      "TeacherCode": "BATTERS",
       "RoomCode": "E2"
     },
     {
