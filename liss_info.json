@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-09T22:48:13.926146+00:00",
+    "generated_at": "2026-12-09T23:10:12.514043+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-10 to 2026-12-17",
@@ -25733,7 +25733,7 @@
       "Period": "P2",
       "ClassCode": "10ENGM",
       "TeacherCode": "TAYLOR",
-      "RoomCode": "TP23"
+      "RoomCode": "TP22"
     },
     {
       "Date": "2026-12-10",
