@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-08T22:47:57.466824+00:00",
+    "generated_at": "2026-12-09T00:20:18.116161+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-09 to 2026-12-16",
@@ -26231,7 +26231,7 @@
       "Period": "P4",
       "ClassCode": "11ENS3",
       "TeacherCode": "ZHAO",
-      "RoomCode": "F9"
+      "RoomCode": "F6"
     },
     {
       "Date": "2026-12-09",
