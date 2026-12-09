@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-09T21:49:55.644716+00:00",
+    "generated_at": "2026-12-09T22:33:59.275054+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-10 to 2026-12-17",
@@ -25837,7 +25837,7 @@
       "Period": "P2",
       "ClassCode": "8DT5",
       "TeacherCode": "JONES",
-      "RoomCode": "C5"
+      "RoomCode": "C10"
     },
     {
       "Date": "2026-12-10",
