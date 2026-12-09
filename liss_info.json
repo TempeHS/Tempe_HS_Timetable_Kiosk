@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-09T00:20:18.116161+00:00",
+    "generated_at": "2026-12-09T02:32:32.955210+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-09 to 2026-12-16",
@@ -30571,7 +30571,7 @@
       "Period": "P2",
       "ClassCode": "9PDHB",
       "TeacherCode": "ROBINSON",
-      "RoomCode": "F3"
+      "RoomCode": "GYM_2"
     },
     {
       "Date": "2026-12-14",
