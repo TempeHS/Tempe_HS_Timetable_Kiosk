@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-10T20:31:30.438531+00:00",
+    "generated_at": "2026-12-11T01:12:07.892301+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-11 to 2026-12-18",
@@ -26279,7 +26279,7 @@
       "Period": "P4",
       "ClassCode": "11HMS1",
       "TeacherCode": "GREENE",
-      "RoomCode": "A1"
+      "RoomCode": "C1"
     },
     {
       "Date": "2026-12-11",
