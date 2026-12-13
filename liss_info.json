@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-13T22:48:03.326050+00:00",
+    "generated_at": "2026-12-13T23:09:48.862828+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-14 to 2026-12-21",
@@ -30272,7 +30272,7 @@
       "Period": "P5",
       "ClassCode": "9PDHW",
       "TeacherCode": "HAMILTON",
-      "RoomCode": "F3"
+      "RoomCode": "COLA_1"
     },
     {
       "Date": "2026-12-16",
@@ -30718,7 +30718,7 @@
       "Period": "P1",
       "ClassCode": "10PDHM",
       "TeacherCode": "HAMILTON",
-      "RoomCode": "P1"
+      "RoomCode": "COLA_2"
     },
     {
       "Date": "2026-12-17",
