@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-13T20:32:21.479628+00:00",
+    "generated_at": "2026-12-13T21:10:51.367552+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-14 to 2026-12-21",
@@ -25471,7 +25471,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "10HISP",
-      "TeacherCode": "O'LOUGHLIN",
+      "TeacherCode": "BLACK",
       "RoomCode": "D4"
     },
     {
@@ -25479,7 +25479,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "10HISR",
-      "TeacherCode": "WHITE",
+      "TeacherCode": "O'LOUGHLIN",
       "RoomCode": "E3"
     },
     {
@@ -25772,7 +25772,7 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "10ENGW",
-      "TeacherCode": "BARZOVSKI",
+      "TeacherCode": "FORISTAL",
       "RoomCode": "TP20"
     },
     {
@@ -25964,7 +25964,7 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "9GEOP",
-      "TeacherCode": "WHITE",
+      "TeacherCode": "BARZOVSKI",
       "RoomCode": "E3"
     },
     {
