@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-13T21:10:51.367552+00:00",
+    "generated_at": "2026-12-13T21:35:28.721691+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-14 to 2026-12-21",
@@ -27016,7 +27016,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "11CHEM2",
-      "TeacherCode": "RAY",
+      "TeacherCode": "OWEN",
       "RoomCode": "BBLAB"
     },
     {
@@ -27208,7 +27208,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "9SCIP",
-      "TeacherCode": "OWEN",
+      "TeacherCode": "RAY",
       "RoomCode": "D12"
     },
     {
