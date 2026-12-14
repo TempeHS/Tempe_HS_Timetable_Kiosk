@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-13T23:09:48.862828+00:00",
+    "generated_at": "2026-12-14T00:25:18.872090+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-14 to 2026-12-21",
@@ -27096,7 +27096,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "7MUS2",
-      "TeacherCode": "BOMBARDIER",
+      "TeacherCode": "RAY",
       "RoomCode": "P4"
     },
     {
@@ -27208,7 +27208,7 @@
       "Type": "Class",
       "Period": "P6",
       "ClassCode": "9SCIP",
-      "TeacherCode": "RAY",
+      "TeacherCode": "BOMBARDIER",
       "RoomCode": "D12"
     },
     {
