@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-14T02:39:04.172946+00:00",
+    "generated_at": "2026-12-14T03:12:55.771447+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-14 to 2026-12-21",
@@ -27386,7 +27386,7 @@
       "Period": "P1",
       "ClassCode": "11HFB2",
       "TeacherCode": "MC HALE",
-      "RoomCode": "D3"
+      "RoomCode": "D6"
     },
     {
       "Date": "2026-12-15",
@@ -29233,7 +29233,7 @@
       "Period": "P2",
       "ClassCode": "11MAS2",
       "TeacherCode": "BANSAL",
-      "RoomCode": "C2"
+      "RoomCode": "CTC"
     },
     {
       "Date": "2026-12-16",
@@ -30088,7 +30088,7 @@
       "Period": "P5",
       "ClassCode": "11HFB2",
       "TeacherCode": "MC HALE",
-      "RoomCode": "D5"
+      "RoomCode": "D3"
     },
     {
       "Date": "2026-12-16",
@@ -31376,7 +31376,7 @@
       "Period": "P3",
       "ClassCode": "11ENT1",
       "TeacherCode": "TILLETT",
-      "RoomCode": "GYM_1"
+      "RoomCode": "C7"
     },
     {
       "Date": "2026-12-17",
