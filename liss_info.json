@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-14T00:25:18.872090+00:00",
+    "generated_at": "2026-12-14T02:39:04.172946+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-14 to 2026-12-21",
@@ -27615,7 +27615,7 @@
       "Period": "P2",
       "ClassCode": "10PDHB",
       "TeacherCode": "IBRAHIM",
-      "RoomCode": "TP23"
+      "RoomCode": "D4"
     },
     {
       "Date": "2026-12-15",
