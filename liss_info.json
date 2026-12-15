@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-15T20:33:41.284671+00:00",
+    "generated_at": "2026-12-15T21:11:56.199211+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-16 to 2026-12-23",
@@ -25552,7 +25552,7 @@
       "Period": "P1",
       "ClassCode": "11HFB1",
       "TeacherCode": "MC HALE",
-      "RoomCode": "D3"
+      "RoomCode": "D2"
     },
     {
       "Date": "2026-12-16",
