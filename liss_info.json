@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-15T21:11:56.199211+00:00",
+    "generated_at": "2026-12-15T21:24:12.608934+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-16 to 2026-12-23",
@@ -25876,7 +25876,7 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "11MAT2",
-      "TeacherCode": "KIM",
+      "TeacherCode": "TAYLOR",
       "RoomCode": "F12"
     },
     {
