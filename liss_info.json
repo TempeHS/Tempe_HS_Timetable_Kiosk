@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-16T02:18:53.624575+00:00",
+    "generated_at": "2026-12-16T02:30:48.442047+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-16 to 2026-12-23",
@@ -26756,7 +26756,7 @@
       "Period": "P5",
       "ClassCode": "7DT2",
       "TeacherCode": "FORISTAL",
-      "RoomCode": "D2"
+      "RoomCode": "CTC"
     },
     {
       "Date": "2026-12-16",
@@ -27490,7 +27490,7 @@
       "Period": "P1",
       "ClassCode": "8DT3",
       "TeacherCode": "FORISTAL",
-      "RoomCode": "D3"
+      "RoomCode": "C2"
     },
     {
       "Date": "2026-12-17",
