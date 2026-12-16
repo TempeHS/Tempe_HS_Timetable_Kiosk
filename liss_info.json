@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-16T20:31:26.221253+00:00",
+    "generated_at": "2026-12-16T21:10:14.611369+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-17 to 2026-12-24",
@@ -25997,7 +25997,7 @@
       "Period": "P2",
       "ClassCode": "9MAT1",
       "TeacherCode": "YE",
-      "RoomCode": "TP22"
+      "RoomCode": "F2"
     },
     {
       "Date": "2026-12-17",
