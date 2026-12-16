@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-16T22:17:45.915863+00:00",
+    "generated_at": "2026-12-16T22:47:46.674007+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-17 to 2026-12-24",
@@ -26639,7 +26639,7 @@
       "Period": "P4",
       "ClassCode": "9MAT3",
       "TeacherCode": "BANSAL",
-      "RoomCode": "F10"
+      "RoomCode": "GP"
     },
     {
       "Date": "2026-12-17",
