@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-16T21:35:32.769486+00:00",
+    "generated_at": "2026-12-16T22:17:45.915863+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-17 to 2026-12-24",
@@ -25933,7 +25933,7 @@
       "Period": "P2",
       "ClassCode": "8CHIR",
       "TeacherCode": "JACKSON",
-      "RoomCode": "P3"
+      "RoomCode": "P2"
     },
     {
       "Date": "2026-12-17",
