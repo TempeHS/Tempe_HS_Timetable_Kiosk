@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-15T22:47:56.352566+00:00",
+    "generated_at": "2026-12-16T02:18:53.624575+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-16 to 2026-12-23",
@@ -27679,7 +27679,7 @@
       "Period": "P2",
       "ClassCode": "10SCIY",
       "TeacherCode": "FULTON",
-      "RoomCode": "BBLAB"
+      "RoomCode": "D12"
     },
     {
       "Date": "2026-12-17",
