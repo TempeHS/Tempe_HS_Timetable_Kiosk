@@ -1,7 +1,7 @@
 {
   "metadata": {
     "school": "TEMPE",
-    "generated_at": "2026-12-16T02:30:48.442047+00:00",
+    "generated_at": "2026-12-16T03:08:35.283987+00:00",
     "source": "sentral_api",
     "total_lessons": 2820,
     "date_range": "2026-12-16 to 2026-12-23",
@@ -27185,7 +27185,7 @@
       "Period": "P6",
       "ClassCode": "9JPN1",
       "TeacherCode": "YIN",
-      "RoomCode": "TP23"
+      "RoomCode": "A1"
     },
     {
       "Date": "2026-12-16",
@@ -27353,7 +27353,7 @@
       "Type": "Class",
       "Period": "P1",
       "ClassCode": "10PDHY",
-      "TeacherCode": "MCGUINNESS",
+      "TeacherCode": "UNKN",
       "RoomCode": "GYM_1"
     },
     {
@@ -27638,7 +27638,7 @@
       "Type": "Class",
       "Period": "P2",
       "ClassCode": "10PDHP",
-      "TeacherCode": "MCGUINNESS",
+      "TeacherCode": "UNKN",
       "RoomCode": "F2"
     },
     {
@@ -28163,7 +28163,7 @@
       "Type": "Class",
       "Period": "P3",
       "ClassCode": "9CHST1",
-      "TeacherCode": "MCGUINNESS",
+      "TeacherCode": "UNKN",
       "RoomCode": "A1"
     },
     {
@@ -28473,7 +28473,7 @@
       "Period": "P4",
       "ClassCode": "9MAT1",
       "TeacherCode": "YE",
-      "RoomCode": "GP"
+      "RoomCode": "F5"
     },
     {
       "Date": "2026-12-17",
