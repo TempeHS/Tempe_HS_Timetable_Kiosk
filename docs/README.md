@@ -308,8 +308,8 @@ Control automatic refresh behavior:
 
 ### API Documentation
 
-- **[Sentral API Guide](sentral_api_guide.pdf)**: Official API documentation
-- **[OpenAPI Spec](openapi.json)**: Technical API reference
+- **[Sentral API Guide](../.dev/sentral_api_guide.pdf)**: Official API documentation
+- **[OpenAPI Spec](../.dev/openapi.json)**: Technical API reference
 
 ### Quick References
 
