@@ -1,0 +1,59 @@
+name: Holiday Mode
+
+# Pauses the other scheduled workflows in the school holidays, then restarts and runs them all
+# on the first day of term. This is the only scheduled workflow that runs in the holidays.
+# Term dates come from Sentral (terms.json), with termDates in config.json as the backup.
+on:
+  schedule:
+    - cron: "17 17 * * *" # 3:17 AM Sydney (AEST) / 4:17 AM (AEDT)
+    - cron: "17 20 * * *" # 6:17 AM / 7:17 AM - backup, as GitHub sometimes skips scheduled runs
+  workflow_dispatch:
+
+concurrency:
+  group: holiday-mode
+  cancel-in-progress: false
+
+jobs:
+  holiday-mode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    permissions:
+      contents: write
+      actions: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: Configure git
+        run: |
+          git config user.name "GitHub Action"
+          git config user.email "action@github.com"
+
+      - name: Look up the next term if its dates are unknown
+        continue-on-error: true
+        env:
+          REST_API_KEY: ${{ secrets.REST_API_KEY }}
+        run: |
+          if [ "$(python3 school_terms.py needs-refresh)" = "true" ]; then
+            pip install -r requirements.txt
+            python3 school_terms.py fetch
+            if ! git diff --quiet -- terms.json; then
+              git add terms.json
+              git commit -m "📅 Update school term dates"
+              git pull --rebase origin main
+              git push origin HEAD:main
+            fi
+          fi
+
+      - name: Pause or restart workflows
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 holiday_mode.py

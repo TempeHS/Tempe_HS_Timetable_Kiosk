@@ -5,6 +5,19 @@ All notable changes to the Timetable Kiosk project will be documented in this fi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### 🆕 Added
+
+- **Holiday Mode**: Scheduled workflows pause in the school holidays, then restart and run on the first day of term
+- **Term Dates**: Read from Sentral, with `termDates` in `config.json` as the backup
+- **Holiday Message**: The kiosk shows when term starts instead of missing or stale data warnings
+
+### 🔧 Fixed
+
+- **Hidden LISS Failures**: A failed timetable generation now fails the workflow instead of committing a log line every 15 minutes
+- **Wrong Cycle Day**: Dates missing from `calendar.xml` no longer use Sentral's week counter as the cycle day
+
 ## [2.2.0] - 2026-10-30
 
 ### 🔧 Fixed

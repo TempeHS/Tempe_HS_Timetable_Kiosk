@@ -145,6 +145,21 @@ function runFixtureKiosk({ now = '2026-10-26T12:55:00', files = {}, coreScript }
 }
 
 describe('index.html smoke tests', () => {
+    it('shows a holiday message without stale data warnings, even if no data loads', async () => {
+        for (const files of [{}, { 'bell_times.json': null, 'calendar.json': null, 'liss_info.json': null }]) {
+            const { header, timetable, notices } = await runFixtureKiosk({ now: '2027-01-05T10:00:00', files });
+            assert.match(header, /School holidays - Term 1 starts Wednesday 03\/02\/2027/);
+            assert.equal(timetable, '');
+            assert.equal(notices, '');
+        }
+    });
+
+    it('prefers term dates from terms.json over config.json', async () => {
+        const files = { 'terms.json': JSON.stringify({ terms: [{ year: 2027, term: 1, start: '2027-02-08', end: '2027-04-09' }] }) };
+        const { header } = await runFixtureKiosk({ now: '2027-01-05T10:00:00', files });
+        assert.match(header, /Monday 08\/02\/2027/);
+    });
+
     it('applies daily changes from liss_info.json: cancelled classes hidden, room changes shown', async () => {
         const liss = JSON.parse(buildKioskFiles()['liss_info.json']);
         liss.daily_changes = [
@@ -176,8 +191,8 @@ describe('index.html smoke tests', () => {
         const calendar = JSON.parse(fs.readFileSync(path.join(ROOT, 'calendar.json'), 'utf8'));
         const bells = JSON.parse(fs.readFileSync(path.join(ROOT, 'bell_times.json'), 'utf8'));
         const liss = JSON.parse(fs.readFileSync(path.join(ROOT, 'liss_info.json'), 'utf8'));
-        const schoolDay = calendar.calendar.find(entry => entry.is_school_day);
-        assert.ok(schoolDay, 'Supplied calendar should contain a school day');
+        // In the holidays the supplied calendar has no school days, so any day will do.
+        const schoolDay = calendar.calendar.find(entry => entry.is_school_day) || calendar.calendar[0];
         const { context, header } = await runKiosk({ now: `${schoolDay.date}T10:00:00` });
         assert.equal(vm.runInContext('bellTimes.length', context), bells.bell_times.length);
         assert.equal(vm.runInContext('lessons.length', context), liss.timetable_data.length + (liss.daily_changes || []).length);
@@ -278,9 +293,9 @@ describe('index.html smoke tests', () => {
         };
         const firstRefresh = context.smoothDataRefresh();
         try {
-            assert.equal(requests, 3);
+            assert.equal(requests, 4);
             await context.smoothDataRefresh();
-            assert.equal(requests, 3);
+            assert.equal(requests, 4);
         } finally {
             release();
             await firstRefresh;
@@ -306,7 +321,7 @@ describe('index.html smoke tests', () => {
         const refresh = context.smoothDataRefresh();
         for (let phase = 0; phase < 2; phase++) {
             await new Promise(resolve => setImmediate(resolve));
-            assert.equal(timers.size, 3);
+            assert.equal(timers.size, phase === 0 ? 4 : 3); // JSON files and terms.json, then XML backups
             for (const timeout of timers) timeout();
         }
         await refresh;

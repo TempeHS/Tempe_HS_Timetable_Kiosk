@@ -74,6 +74,17 @@ By default, workflows run:
 - **Manually**: Click "Run workflow" anytime
 - **On push**: When code is updated
 
+### School Holidays
+
+**Holiday Mode** (`holiday-mode.yml`) is the only scheduled workflow that runs in the holidays. It runs early each morning (with one backup run) and:
+
+- **In the holidays:** disables LISS Timetable Updates, Weekly Data Update, Weekly Health Check and Keep Alive.
+- **On the first day of term (staff days included):** enables them and runs each one. If the weekly update fails, it is retried on the next run.
+
+Workflows it paused are listed in `.github/paused-workflows.json`. To run one during the holidays, enable it in the Actions tab first; it is paused again the next morning.
+
+Term dates come from Sentral (`terms.json`). `termDates` in `config.json` is the backup for terms Sentral doesn't supply, and `studentStart` sets the return date shown on the kiosk. **Add next year's dates during Term 4** - the health check reports it when they are missing. If the dates are unknown, workflows keep running.
+
 ### Current Schedule
 
 The main data update runs weekly:

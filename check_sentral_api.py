@@ -14,13 +14,14 @@ import os
 import sys
 import tempfile
 from collections import Counter
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from typing import Any, Dict, List, Optional
 from zoneinfo import ZoneInfo
 
 import generate_bell_times
 import generate_calendar
 import generate_liss_info
+import school_terms
 from sentral_rest_client import SentralAPIClient
 
 # Documented values for timetableDailyLesson.type in .dev/openapi.json.
@@ -106,6 +107,12 @@ def check_daily_feed(records: List[Dict[str, Any]]) -> List[str]:
     return problems
 
 
+def check_terms(terms: List[Dict[str, Any]], today: date) -> List[str]:
+    if school_terms.next_term(terms, today):
+        return []
+    return ["Term dates: next term's dates are unknown, so workflows won't pause for the holidays - add them to termDates in config.json"]
+
+
 def fetch_daily_feed(client: SentralAPIClient, date_from: str, date_to: str) -> Optional[List[Dict[str, Any]]]:
     records, offset, limit = [], 0, 200
     while True:
@@ -150,6 +157,7 @@ def run_checks(tmp: str) -> Dict[str, List[str]]:
     client = SentralAPIClient.from_config('config.json')
     feed = fetch_daily_feed(client, date_from, date_to) if client else None
     results['Daily feed'] = check_daily_feed(feed) if feed is not None else ['Daily feed: request failed']
+    results['Term dates'] = check_terms(school_terms.load_terms(), today)
     return results
 
 

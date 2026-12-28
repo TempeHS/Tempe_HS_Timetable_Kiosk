@@ -58,7 +58,8 @@ jobs:
   report:
     name: Open or close health check issue
     needs: [sentral-api, actions-up-to-date]
-    if: always() && github.event_name == 'schedule'
+    # Also when Holiday Mode runs it on the first day back
+    if: always() && (github.event_name == 'schedule' || github.actor == 'github-actions[bot]')
     runs-on: ubuntu-latest
     permissions:
       issues: write

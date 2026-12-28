@@ -682,6 +682,8 @@ Licensed under the MIT License. See the LICENSE file for details.
         let calendarData = [];
         let hasRendered = false;
         let dataStatus = {};
+        let sentralTerms = [];
+        let terms = [];
         let lissUpdatedAt = null;
         
         // Each source loads independently; a source that fails keeps its last good data.
@@ -711,6 +713,22 @@ Licensed under the MIT License. See the LICENSE file for details.
             return failures;
         }
 
+        // Term dates: terms.json (from Sentral) over termDates in config.json.
+        async function loadTerms() {
+            // A cached older timetable-core.js may not have the holiday functions yet.
+            if (typeof Core.mergeTerms !== 'function') return;
+            try {
+                sentralTerms = (await fetchJson('terms.json')).terms;
+            } catch (error) {
+                debugWarn('⚠️  TERMS: Using saved or manual term dates:', error.message);
+            }
+            terms = Core.mergeTerms(CONFIG.termDates, sentralTerms);
+        }
+
+        function getHolidayMessage(displayDate) {
+            return terms.length ? Core.getHolidayMessage(terms, getCurrentTime(), displayDate) : null;
+        }
+
         function renderNotices() {
             try {
                 const notices = Core.getDataNotices(dataStatus, new Date());
@@ -723,14 +741,26 @@ Licensed under the MIT License. See the LICENSE file for details.
         }
 
         function render(failures = []) {
-            renderNotices();
             try {
+                const holidayMessage = getHolidayMessage();
+                if (holidayMessage) {
+                    // Data isn't refreshed in the holidays, so stale data warnings don't apply.
+                    setHTMLIfChanged('data-notices', '');
+                    renderMessage(holidayMessage);
+                    hasRendered = true;
+                    return;
+                }
+                renderNotices();
                 if (!bellTimes.length || !lessons.length || !calendarData.length) {
                     renderLoadError(failures);
                     return;
                 }
-                const view = Core.selectDisplay({ bellTimes, lessons, calendar: calendarData, now: getCurrentTime(), config: CONFIG });
-                if (!view.period) {
+                const calendar = terms.length ? Core.mergeCalendars(Core.getHolidayCalendar(terms), calendarData) : calendarData;
+                const view = Core.selectDisplay({ bellTimes, lessons, calendar, now: getCurrentTime(), config: CONFIG });
+                const comingHoliday = getHolidayMessage(view.date);
+                if (comingHoliday) {
+                    renderMessage(comingHoliday);
+                } else if (!view.period) {
                     renderMessage(view.message);
                 } else {
                     renderHeader(view.period, view.date, view.forceNextDay);
@@ -745,7 +775,7 @@ Licensed under the MIT License. See the LICENSE file for details.
         }
         
         async function main() {
-            const failures = await loadAllData();
+            const [failures] = await Promise.all([loadAllData(), loadTerms()]);
             render(failures);
         }
 

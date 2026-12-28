@@ -12,6 +12,8 @@
     const MS_PER_DAY = 24 * 60 * 60 * 1000;
     const DEFAULT_CLASS_CODE_PATTERN = /^(\d+)/;
     const MAX_PERIOD_STEPS = 40;
+    // Keep in step with MAX_HOLIDAY_DAYS in school_terms.py.
+    const MAX_HOLIDAY_DAYS = 60;
     const UNSAFE_KEYS = new Set(['__proto__', 'constructor', 'prototype']);
 
     const DEFAULT_CONFIG = {
@@ -40,6 +42,7 @@
                 P1: { showFromTime: '08:20', description: 'Period 1' }
             }
         },
+        termDates: [],
         sportPeriods: {
             tuesday: {
                 periods: ['P5', 'P6'],
@@ -163,6 +166,59 @@
             }
         }
         return [...byKey.values()].sort((a, b) => toDate(a.date) - toDate(b.date));
+    }
+
+    // --- school holidays ---
+
+    const dateFromKey = key => { const [y, m, d] = key.split('-').map(Number); return new Date(y, m - 1, d); };
+
+    // Sentral's dates win; manual dates (config.termDates) fill the gaps. Sentral doesn't say when
+    // students return after staff days, so studentStart always comes from the manual dates.
+    function mergeTerms(manual, sentral) {
+        const isKey = v => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v);
+        const byTerm = new Map();
+        for (const list of [manual, sentral]) {
+            for (const t of Array.isArray(list) ? list : []) {
+                if (!t || !isKey(t.start) || !isKey(t.end) || t.start >= t.end) continue;
+                const id = `${t.year}-${t.term}`;
+                const studentStart = t.studentStart || (byTerm.get(id) || {}).studentStart;
+                const firstDay = isKey(studentStart) && studentStart > t.start ? studentStart : t.start;
+                byTerm.set(id, { term: t.term, end: t.end, studentStart, firstDay });
+            }
+        }
+        return [...byTerm.values()].sort((a, b) => (a.firstDay < b.firstDay ? -1 : 1));
+    }
+
+    // Pairs of neighbouring terms with a believable holiday between them.
+    function getHolidays(terms) {
+        return terms.slice(1)
+            .map((next, i) => ({ lastDay: terms[i].end, next }))
+            .filter(h => h.next.firstDay > h.lastDay
+                && (dateFromKey(h.next.firstDay) - dateFromKey(h.lastDay)) / MS_PER_DAY <= MAX_HOLIDAY_DAYS);
+    }
+
+    // Calendar entries marking every holiday date as a non-school day.
+    function getHolidayCalendar(terms) {
+        const entries = [];
+        for (const { lastDay, next } of getHolidays(terms)) {
+            const d = dateFromKey(lastDay);
+            for (d.setDate(d.getDate() + 1); toDateKey(d) < next.firstDay; d.setDate(d.getDate() + 1)) {
+                entries.push({ date: new Date(d), dayName: 'holiday', dayNumber: 0, isSchoolDay: false, dayType: 'holiday', source: 'terms' });
+            }
+        }
+        return entries;
+    }
+
+    // The message to show in the holidays, else null. Pass the date about to be displayed to also
+    // cover the last afternoon of term, when the next lessons are not until next term.
+    function getHolidayMessage(terms, now, displayDate = now) {
+        const today = toDateKey(now);
+        const shown = toDateKey(displayDate);
+        const holiday = getHolidays(terms).find(h => today < h.next.firstDay
+            && (today > h.lastDay || (today === h.lastDay && shown > h.lastDay)));
+        if (!holiday) return null;
+        const first = dateFromKey(holiday.next.firstDay);
+        return `School holidays - Term ${holiday.next.term} starts ${formatLongDay(first)} ${formatAuDate(first)}`;
     }
 
     function isSchoolDay(calendarData, date, config) {
@@ -546,6 +602,9 @@
         findCalendarEntry,
         getDayNumber,
         mergeCalendars,
+        mergeTerms,
+        getHolidayCalendar,
+        getHolidayMessage,
         isSchoolDay,
         getNextSchoolDay,
         getBellTimesForDay,

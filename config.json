@@ -57,6 +57,13 @@
       }
     }
   },
+  "termDates": [
+    { "year": 2026, "term": 4, "start": "2026-10-12", "end": "2026-12-17", "studentStart": "2026-10-13" },
+    { "year": 2027, "term": 1, "start": "2027-01-28", "end": "2027-04-09", "studentStart": "2027-02-03" },
+    { "year": 2027, "term": 2, "start": "2027-04-27", "end": "2027-07-02", "studentStart": "2027-04-29" },
+    { "year": 2027, "term": 3, "start": "2027-07-19", "end": "2027-09-24", "studentStart": "2027-07-20" },
+    { "year": 2027, "term": 4, "start": "2027-10-11", "end": "2027-12-17" }
+  ],
   "sportPeriods": {
     "tuesday": {
       "periods": ["P5", "P6"],

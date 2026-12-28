@@ -113,6 +113,10 @@ jobs:
             exit 1
           fi
 
+      - name: Update school term dates
+        continue-on-error: true # Saved and manual dates still apply
+        run: python3 school_terms.py fetch
+
       - name: Check for changes
         id: changes
         run: |
@@ -132,6 +136,10 @@ jobs:
               echo "⏭️ ${file} unchanged and timestamp still fresh - not committing"
             fi
           done
+          if ! git diff --quiet -- terms.json; then
+            changes=true
+            echo "✅ terms.json will be committed"
+          fi
           echo "changes=$changes" >> "$GITHUB_OUTPUT"
 
       - name: Pull latest changes before commit
@@ -143,7 +151,7 @@ jobs:
 
           # Stash any local changes before pulling
           echo "📦 Stashing local changes..."
-          git stash push -m "Auto-stash before pull" -- bell_times.json calendar.json .logs/*.log
+          git stash push -m "Auto-stash before pull" -- bell_times.json calendar.json terms.json .logs/*.log
 
           # Pull latest changes
           git pull --rebase origin main || {
@@ -156,7 +164,7 @@ jobs:
           git stash pop || {
             echo "⚠️ Stash pop failed, checking if there are conflicts..."
             # If stash pop fails, manually apply the stashed files
-            git checkout stash@{0} -- bell_times.json calendar.json .logs/*.log 2>/dev/null || true
+            git checkout stash@{0} -- bell_times.json calendar.json terms.json .logs/*.log 2>/dev/null || true
             git stash drop || true
           }
 
@@ -165,7 +173,7 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: "📊 Weekly data update: bell times and calendar"
-          file_pattern: "bell_times.json calendar.json .logs/*_generation.log"
+          file_pattern: "bell_times.json calendar.json terms.json .logs/*_generation.log"
           commit_user_name: "GitHub Action"
           commit_user_email: "action@github.com"
           commit_author: "Weekly Data Bot <action@github.com>"

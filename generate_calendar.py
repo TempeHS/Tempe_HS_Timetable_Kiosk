@@ -94,6 +94,12 @@ def validate_calendar_data(calendar_data: List[Dict[str, Any]]) -> str:
         return f"PASSED - {len(calendar_data)} entries validated successfully"
 
 
+CYCLE_DAY_NUMBERS = {
+    'MonA': 1, 'TueA': 2, 'WedA': 3, 'ThuA': 4, 'FriA': 5,
+    'MonB': 6, 'TueB': 7, 'WedB': 8, 'ThuB': 9, 'FriB': 10
+}
+
+
 def load_day_type_mapping() -> Dict[int, str]:
     """
     Load day type ID to name mapping from Sentral API.
@@ -247,11 +253,21 @@ def generate_calendar_json(days_ahead: int = 7) -> tuple[List[Dict[str, Any]], i
         xml_day_name = xml_data.get('day_name', 'unknown')
         xml_day_number = xml_data.get('day_number', 0)
 
+        # Sentral links each date to a timetable day such as "MonA"
+        day_rel = ((record.get('relationships') or {}).get('day') or {}).get('data') or {}
+        api_day_name = day_type_mapping.get(day_rel.get('id'))
+
         # Determine day type
         if cycle and is_daily_timetable:
-            # School day with cycle
-            day_name = xml_day_name if xml_day_name != 'unknown' else f'Cycle{cycle}'
-            day_number = xml_day_number if xml_day_number > 0 else cycle
+            # School day. "cycle" counts the weeks, so it can't be used as the day number (1-10).
+            if api_day_name in CYCLE_DAY_NUMBERS:
+                day_name = api_day_name
+                day_number = CYCLE_DAY_NUMBERS[api_day_name]
+            else:
+                day_name = xml_day_name if xml_day_name != 'unknown' else f'Cycle{cycle}'
+                day_number = xml_day_number
+                if not day_number:
+                    print(f"⚠️  No cycle day (1-10) found for school day {date}")
             day_type = 'school'
         elif is_daily_timetable and not cycle:
             # Special school day without cycle

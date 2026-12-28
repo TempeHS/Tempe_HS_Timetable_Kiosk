@@ -70,8 +70,12 @@ jobs:
           echo "Sydney time: $sydney_time"
           echo "Sydney day: $sydney_day (1=Mon, 7=Sun)"
 
+          # Manual runs, and the restart after the holidays, always go ahead
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+            echo "within_hours=true" >> $GITHUB_OUTPUT
+            echo "✅ Run on request - proceeding with LISS update"
           # Check if it's a weekday (1-5 = Monday-Friday)
-          if [ "$sydney_day" -ge 1 ] && [ "$sydney_day" -le 5 ]; then
+          elif [ "$sydney_day" -ge 1 ] && [ "$sydney_day" -le 5 ]; then
             # Check if time is between 7:30 AM and 3:30 PM
             if ([ "$sydney_hour" -eq 7 ] && [ "$sydney_minute" -ge 30 ]) || \
                ([ "$sydney_hour" -ge 8 ] && [ "$sydney_hour" -le 14 ]) || \
@@ -106,6 +110,7 @@ jobs:
         if: steps.time_check.outputs.within_hours == 'true'
         env:
           LISS_DEBUG: "true" # Enable debug mode for better diagnostics
+        shell: bash # Turns on pipefail, so "| tee" below can't hide a failed generation
         run: |
           echo "🏫 Generating LISS timetable data..."
           echo "🐛 Debug mode enabled for enhanced API diagnostics"
