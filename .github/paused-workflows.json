@@ -1,1 +1,6 @@
-[]
+[
+  "weekly-data-update.yml",
+  "liss-timetable-updates.yml",
+  "keep-alive.yml",
+  "weekly-health-check.yml"
+]
